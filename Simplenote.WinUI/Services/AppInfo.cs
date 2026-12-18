@@ -22,7 +22,7 @@ namespace Simplenote.WinUI.Services
 
         public const string LicenseUrl = SourceUrl + "/blob/master/LICENSE.txt";
 
-        public const string PrivacyUrl = SourceUrl + "#privacy";
+        public const string PrivacyUrl = "https://francescomazzella.github.io/fluentnote/privacy";
 
         /// <summary>The service's terms, which apply to the Simplenote account the app signs in to.</summary>
         public const string SimplenoteTermsUrl = "https://simplenote.com/terms/";

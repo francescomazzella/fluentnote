@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="What FluentNote keeps on your PC, and what it contacts.">
+<title>FluentNote Privacy Statement</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root { color-scheme: light dark; --text: #1b1b1b; --muted: #5d5d5d; --back: #fafafa; --link: #005fb8; }
+@media (prefers-color-scheme: dark) { :root { --text: #f3f3f3; --muted: #b5b5b5; --back: #202020; --link: #60cdff; } }
+body { margin: 0 auto; padding: 40px 20px 64px; max-width: 680px; background: var(--back); color: var(--text); font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+header { display: flex; gap: 16px; align-items: center; margin-bottom: 24px; }
+h1 { margin: 0; font-size: 28px; line-height: 1.25; }
+h2 { margin: 32px 0 8px; font-size: 20px; }
+li { margin-bottom: 8px; }
+a { color: var(--link); }
+.date { margin: 0; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+<img src="icon.svg" alt="" width="56" height="56">
+<div>
+<h1>FluentNote Privacy Statement</h1>
+<p class="date">Last updated <time datetime="2026-12-18">December 18, 2026</time></p>
+</div>
+</header>
+<main>
+<p>FluentNote is a Windows client for Simplenote, made independently: it isn't made or endorsed by Automattic, the makers of Simplenote. FluentNote has no servers of its own, and collects nothing about you: no analytics, no tracking, no ads.</p>
+
+<h2>Your account and notes</h2>
+<p>FluentNote signs in to Simplenote with the account you give it and syncs your notes, tags and account settings with Simplenote's servers, as Simplenote's own apps do. What Simplenote does with them is covered by <a href="https://simplenote.com/terms/">Simplenote's terms</a> and <a href="https://automattic.com/privacy/">Automattic's privacy policy</a>.</p>
+<p>If you sign in to a server of your own instead, your notes go only to that server.</p>
+
+<h2>What stays on this PC</h2>
+<ul>
+<li>Your notes, tags and their earlier versions, so they work offline (in the app's local data folder).</li>
+<li>The sign-in token, in Windows' Credential Manager. Your password isn't kept.</li>
+<li>Your settings.</li>
+<li>If you add FluentNote's widgets to the Widgets Board, the notes they show, which Windows keeps to draw them.</li>
+<li><code>crash.log</code>, describing what went wrong when the app crashed.</li>
+</ul>
+<p>Logging out removes the notes, tags and token from this PC.</p>
+
+<h2>When FluentNote contacts anything else</h2>
+<ul>
+<li><strong>Crash reports</strong> are never sent on their own. After a crash, FluentNote shows what went wrong and lets you report it on GitHub or copy it. The report holds versions and where in the app it happened, with anything quoted, email addresses and your user name left out. Reporting it on GitHub falls under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
+<li><strong>Images in Markdown notes</strong> are loaded from the websites they're on when the note is previewed, as a browser would.</li>
+<li><strong>Writing tools</strong> run an AI model on this PC with Microsoft's Foundry Local: the text you use them on never leaves it. The list of models and the models you download come from Microsoft, and Foundry Local may send Microsoft a minimal event saying it's running (FluentNote turns off the rest of its telemetry). Models downloaded in FluentNote are kept in its folder; models installed with Foundry Local's own <code>foundry</code> command are only read.</li>
+<li><strong>Links</strong> you follow, Change password, Delete account and verifying your email open in your browser.</li>
+</ul>
+
+<h2>Questions</h2>
+<p>Ask in the project's <a href="https://github.com/francescomazzella/fluentnote/issues">issues</a>.</p>
+</main>
+</body>
+</html>
