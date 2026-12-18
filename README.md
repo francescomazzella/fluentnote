@@ -5,7 +5,7 @@ It syncs with Simplenote's servers, or with a self-hosted server ([Simplenote.Se
 and keeps notes on the PC so they work offline.
 
 FluentNote is made independently: it isn't made or endorsed by Automattic, the makers of Simplenote. It's licensed under
-the [GNU AGPL 3.0](LICENSE.txt); see also its [privacy statement](#privacy) and the
+the [GNU AGPL 3.0](LICENSE.txt); see also its [privacy statement](https://francescomazzella.github.io/fluentnote/privacy) and the
 [third-party notices](THIRD-PARTY-NOTICES.txt).
 
 ## Install
@@ -50,40 +50,5 @@ They run on any OS with the .NET 8 SDK; the WinUI app itself has no automated te
 
 ## Privacy
 
-FluentNote is a Windows client for Simplenote, made independently: it isn't made or endorsed by Automattic, the makers
-of Simplenote. FluentNote has no servers of its own, and collects nothing about you: no analytics, no tracking, no ads.
-
-### Your account and notes
-
-FluentNote signs in to Simplenote with the account you give it and syncs your notes, tags and account settings with
-Simplenote's servers, as Simplenote's own apps do. What Simplenote does with them is covered by
-[Simplenote's terms](https://simplenote.com/terms/) and [Automattic's privacy policy](https://automattic.com/privacy/).
-
-If you sign in to a server of your own instead, your notes go only to that server.
-
-### What stays on this PC
-
-- Your notes, tags and their earlier versions, so they work offline (in the app's local data folder).
-- The sign-in token, in Windows' Credential Manager. Your password isn't kept.
-- Your settings.
-- If you add FluentNote's widgets to the Widgets Board, the notes they show, which Windows keeps to draw them.
-- `crash.log`, describing what went wrong when the app crashed.
-
-Logging out removes the notes, tags and token from this PC.
-
-### When FluentNote contacts anything else
-
-- **Crash reports** are never sent on their own. After a crash, FluentNote shows what went wrong and lets you report it
-  on GitHub or copy it. The report holds versions and where in the app it happened, with anything quoted, email
-  addresses and your user name left out. Reporting it on GitHub falls under
-  [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
-- **Images in Markdown notes** are loaded from the websites they're on when the note is previewed, as a browser would.
-- **Writing tools** run an AI model on this PC with Microsoft's Foundry Local: the text you use them on never leaves
-  it. The list of models and the models you download come from Microsoft, and Foundry Local may send Microsoft a
-  minimal event saying it's running (FluentNote turns off the rest of its telemetry). Models downloaded in FluentNote
-  are kept in its folder; models installed with Foundry Local's own `foundry` command are only read.
-- **Links** you follow, Change password, Delete account and verifying your email open in your browser.
-
-### Questions
-
-Ask in the project's [issues](https://github.com/francescomazzella/fluentnote/issues).
+FluentNote collects nothing about you. The [privacy statement](https://francescomazzella.github.io/fluentnote/privacy) says what it keeps on your PC and
+what it contacts. It's [docs/privacy.html](docs/privacy.html), published with GitHub Pages.
