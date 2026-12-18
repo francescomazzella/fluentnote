@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "Simplenote.WinUI (Package)": {
+      "commandName": "MsixPackage"
+    }
+  }
+}

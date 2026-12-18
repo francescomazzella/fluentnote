@@ -1,0 +1,24 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Project Path="Simplenote.Core/Simplenote.Core.csproj" />
+  <Project Path="Simplenote.Core.Tests/Simplenote.Core.Tests.csproj" />
+  <Project Path="Simplenote.MarkdownTextBlock/Simplenote.MarkdownTextBlock.csproj" />
+  <Project Path="Simplenote.Server/Simplenote.Server.csproj" />
+  <Project Path="Simplenote.Server.Tests/Simplenote.Server.Tests.csproj" />
+  <Project Path="Simplenote.Sync.Tests/Simplenote.Sync.Tests.csproj" />
+  <Project Path="Simplenote.Sync/Simplenote.Sync.csproj" Id="e73544ce-c62d-4767-8d33-05f5ceea7074" />
+  <Project Path="Simplenote.WinUI/Simplenote.WinUI.csproj">
+    <Platform Solution="*|ARM64" Project="ARM64" />
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+    <Deploy />
+  </Project>
+</Solution>

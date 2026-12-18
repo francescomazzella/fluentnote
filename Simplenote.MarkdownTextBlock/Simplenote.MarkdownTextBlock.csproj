@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>CommunityToolkit.WinUI.Controls</RootNamespace>
+    <RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
+    <UseWinUI>true</UseWinUI>
+    <!-- The Labs build system normally defines this -->
+    <DefineConstants>$(DefineConstants);WINAPPSDK;WINUI3</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+    <!-- Third-party code: keep the repo's strict analyzers and warnings-as-errors off it -->
+    <RunAnalyzers>false</RunAnalyzers>
+    <EnforceCodeStyleInBuild>false</EnforceCodeStyleInBuild>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HtmlAgilityPack" Version="1.11.71" />
+    <PackageReference Include="Markdig" Version="1.4.0" />
+    <PackageReference Include="Roman-Numerals" Version="2.0.1" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.5.1" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
+  </ItemGroup>
+
+  <!-- Global usings the Labs build system normally adds -->
+  <ItemGroup>
+    <Using Include="Microsoft.UI" />
+    <Using Include="Microsoft.UI.Text" />
+    <Using Include="Microsoft.UI.Xaml" />
+    <Using Include="Microsoft.UI.Xaml.Controls" />
+    <Using Include="Microsoft.UI.Xaml.Controls.Primitives" />
+    <Using Include="Microsoft.UI.Xaml.Data" />
+    <Using Include="Microsoft.UI.Xaml.Documents" />
+    <Using Include="Microsoft.UI.Xaml.Input" />
+    <Using Include="Microsoft.UI.Xaml.Markup" />
+    <Using Include="Microsoft.UI.Xaml.Media" />
+    <Using Include="Microsoft.UI.Xaml.Media.Imaging" />
+    <Using Include="Microsoft.UI.Xaml.Media.Media3D" />
+    <Using Include="Microsoft.UI.Xaml.Shapes" />
+    <Using Include="System.Runtime.InteropServices.WindowsRuntime" />
+    <Using Include="System.Text" />
+    <Using Include="System.Text.RegularExpressions" />
+    <Using Include="Windows.Foundation" />
+  </ItemGroup>
+</Project>

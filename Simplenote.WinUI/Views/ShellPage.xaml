@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Simplenote.WinUI.Views.ShellPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Simplenote.WinUI.Views"
+    xmlns:controls="using:Simplenote.WinUI.Controls"
+    xmlns:loc="using:LocalizationKit.WinUI"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <NavigationView
+        x:Name="ContentNavigationView"
+        IsBackButtonVisible="Collapsed"
+        IsPaneToggleButtonVisible="False"
+        IsPaneOpen="{x:Bind NavigationService.IsNavigationPaneOpen, Mode=OneWay}"
+        OpenPaneLength="200">
+        <NavigationView.PaneCustomContent>
+            <StackPanel>
+                <!-- PaneCustomContent sits outside NavigationView's own item collections, so nothing in
+                     here gets numbered or selected for us: the set position has to be stated by hand, and
+                     PaneCommandItem replaces the selection pattern these items can't honour. -->
+                <controls:PaneCommandItem
+                    x:Name="NewNoteItem"
+                    Content="{loc:Text Key=Shell.NewNote}"
+                    AutomationProperties.Name="{loc:Text Key=Shell.NewNote}"
+                    AutomationProperties.PositionInSet="1"
+                    AutomationProperties.SizeOfSet="3">
+                    <controls:PaneCommandItem.KeyboardAccelerators>
+                        <KeyboardAccelerator Key="N" Modifiers="Control" Invoked="OnFixedItemAcceleratorInvoked" />
+                    </controls:PaneCommandItem.KeyboardAccelerators>
+                    <controls:PaneCommandItem.Icon>
+                        <SymbolIcon Symbol="Add" />
+                    </controls:PaneCommandItem.Icon>
+                </controls:PaneCommandItem>
+
+                <NavigationViewItemSeparator />
+
+                <controls:PaneCommandItem x:Name="AllNotesItem" Content="{loc:Text Key=Shell.AllNotes}" AutomationProperties.Name="{loc:Text Key=Shell.AllNotes}" AutomationProperties.PositionInSet="2" AutomationProperties.SizeOfSet="3">
+                    <controls:PaneCommandItem.KeyboardAccelerators>
+                        <KeyboardAccelerator Key="A" Modifiers="Control,Shift" Invoked="OnFixedItemAcceleratorInvoked" />
+                    </controls:PaneCommandItem.KeyboardAccelerators>
+                    <controls:PaneCommandItem.Icon>
+                        <FontIcon Glyph="&#xF571;" />
+                    </controls:PaneCommandItem.Icon>
+                </controls:PaneCommandItem>
+
+                <controls:PaneCommandItem x:Name="TrashItem" Content="{loc:Text Key=Shell.Trash}" AutomationProperties.Name="{loc:Text Key=Shell.Trash}" AutomationProperties.PositionInSet="3" AutomationProperties.SizeOfSet="3">
+                    <controls:PaneCommandItem.KeyboardAccelerators>
+                        <KeyboardAccelerator Key="T" Modifiers="Control,Shift" Invoked="OnFixedItemAcceleratorInvoked" />
+                    </controls:PaneCommandItem.KeyboardAccelerators>
+                    <controls:PaneCommandItem.Icon>
+                        <FontIcon Glyph="&#xE74D;" />
+                    </controls:PaneCommandItem.Icon>
+                    <controls:PaneCommandItem.ContextFlyout>
+                        <MenuFlyout>
+                            <MenuFlyoutItem
+                                Text="{loc:Text Key=Shell.EmptyTrash}"
+                                Icon="Delete"
+                                Click="OnEmptyTrashClick"
+                                Foreground="{ThemeResource SystemFillColorCriticalBrush}" />
+                        </MenuFlyout>
+                    </controls:PaneCommandItem.ContextFlyout>
+                </controls:PaneCommandItem>
+
+                <NavigationViewItemSeparator />
+            </StackPanel>
+        </NavigationView.PaneCustomContent>
+
+        <NavigationView.MenuItems>
+            <NavigationViewItemHeader x:Name="TagsHeader" Content="{loc:Text Key=Shell.Tags}" Visibility="Collapsed" />
+        </NavigationView.MenuItems>
+
+        <Grid>
+            <Frame x:Name="ContentFrame" />
+
+            <Border
+                HorizontalAlignment="Center" VerticalAlignment="Bottom"
+                Margin="0,0,0,24" MaxWidth="480"
+                CornerRadius="{StaticResource ControlCornerRadius}"
+                Background="{ThemeResource AcrylicInAppFillColorDefaultBrush}">
+                <InfoBar x:Name="DropInfoBar" Severity="Success" IsClosable="True">
+                    <InfoBar.ActionButton>
+                        <Button x:Name="DropUndoButton" Content="{loc:Text Key=Shell.Undo}" Click="OnDropUndoClick" />
+                    </InfoBar.ActionButton>
+                </InfoBar>
+            </Border>
+        </Grid>
+    </NavigationView>
+</Page>

@@ -1,0 +1,127 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <LangVersion>14</LangVersion>
+    <RootNamespace>Simplenote.WinUI</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x86;x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
+    <PublishProfile>win-$(Platform).pubxml</PublishProfile>
+    <UseWinUI>true</UseWinUI>
+    <WinUISDKReferences>false</WinUISDKReferences>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <DefaultLanguage>en-US</DefaultLanguage>
+    <LocalizationKitCultures>en-US;it-IT;es-ES;</LocalizationKitCultures>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Controls\MarkdownPreview.xaml" />
+    <None Remove="Views\LoginPage.xaml" />
+    <None Remove="Views\MainPage.xaml" />
+    <None Remove="Views\ModelsManagerDialogContent.xaml" />
+    <None Remove="Views\SettingsPage.xaml" />
+    <None Remove="Views\ShellPage.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Read as loose XML at runtime by LocalizationKit, so they have to reach the output folder.
+         The Windows App SDK also globs them as PRIResource, which is what the resource designer and
+         the Resource Explorer edit; that still happens and still feeds resources.pri. -->
+    <Content Include="Strings\**\*.resw" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Drawn from branding/fluentnote.svg by branding/make-assets.ps1 -->
+    <Content Include="Assets\*.png" />
+    <Content Include="..\THIRD-PARTY-NOTICES.txt" Link="ThirdPartyNotices.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Manifest Include="$(ApplicationManifest)" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(DisableMsixProjectCapabilityAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <ProjectCapability Include="Msix" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.MetadataControl" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.Segmented" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.Sizers" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.TokenizingTextBox" Version="8.2.251219" />
+    <PackageReference Include="Markdig" Version="1.4.0" />
+    <PackageReference Include="Microsoft.AI.Foundry.Local" Version="2.2.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.13" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.5.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Views\SettingsPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Views\ShellPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Views\LoginPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Views\MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The core package is LocalizationKit.Core, not LocalizationKit: that id belongs to an
+         unrelated package on nuget.org. The assembly and the namespaces are plain LocalizationKit. -->
+    <PackageReference Include="LocalizationKit.Core" Version="0.1.0" />
+    <PackageReference Include="LocalizationKit.Resources.Resw" Version="0.1.0" />
+    <PackageReference Include="LocalizationKit.WinUI" Version="0.1.0" />
+    <!-- The ICU engine. Without it the simple formatter substitutes arguments but knows nothing
+         about plural categories, so a plural message would quietly render its "other" form. -->
+    <PackageReference Include="LocalizationKit.Messages.Icu" Version="0.1.0" />
+    <!-- Build-time only: validates the .resw files on every build and generates a constant for
+         every key. PrivateAssets="all" keeps it out of anything that references this project.
+         It carries its own copy of the CLI and its own generator, so neither has to be wired up. -->
+    <PackageReference Include="LocalizationKit.Build" Version="0.1.0" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Simplenote.MarkdownTextBlock\Simplenote.MarkdownTextBlock.csproj" />
+    <ProjectReference Include="..\Simplenote.Sync\Simplenote.Sync.csproj" />
+    <ProjectReference Include="..\Simplenote.Core\Simplenote.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Views\ModelsManagerDialogContent.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Controls\MarkdownPreview.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+
+  <PropertyGroup Condition="'$(DisableHasPackageAndPublishMenuAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <HasPackageAndPublishMenu>true</HasPackageAndPublishMenu>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PublishReadyToRun Condition="'$(Configuration)' == 'Debug'">False</PublishReadyToRun>
+    <PublishReadyToRun Condition="'$(Configuration)' != 'Debug'">True</PublishReadyToRun>
+    <!-- The template trims Release builds, but LocalizationKit finds dependency properties by name
+         at runtime, which the trimmer cannot follow (IL2104): a trimmed build would lose strings,
+         or the live language switch, with nothing to show for it at build time. -->
+    <PublishTrimmed>False</PublishTrimmed>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+</Project>

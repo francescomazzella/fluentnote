@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      # One project at a time: dotnet test takes a single project, and the solution cannot stand in
+      # for them because it carries the WinUI app, which needs Windows.
+      - name: Simplenote.Core.Tests
+        run: dotnet test Simplenote.Core.Tests/Simplenote.Core.Tests.csproj -c Release
+
+      - name: Simplenote.Sync.Tests
+        run: dotnet test Simplenote.Sync.Tests/Simplenote.Sync.Tests.csproj -c Release
+
+      - name: Simplenote.Server.Tests
+        run: dotnet test Simplenote.Server.Tests/Simplenote.Server.Tests.csproj -c Release
+
+  app:
+    name: App
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Everything targets net8.0, but the app is written in C# 14, which only the newer SDK compiles.
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      # Warnings are errors and code style is enforced in the build (Directory.Build.props), so this
+      # is also the analyzer pass over the app and the libraries it references.
+      - name: Build
+        run: dotnet build Simplenote.WinUI/Simplenote.WinUI.csproj -c Release -p:Platform=x64

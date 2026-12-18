@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Simplenote.WinUI.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Simplenote.WinUI.Views"
+    xmlns:services="using:Simplenote.WinUI.Services"
+    xmlns:toolkit="using:CommunityToolkit.WinUI.Controls"
+    xmlns:loc="using:LocalizationKit.WinUI"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Page.Resources>
+        <local:TextSizeToolTipConverter x:Key="TextSizeToolTip" />
+        <x:Double x:Key="SettingsCardSpacing">4</x:Double>
+
+        <Style
+            x:Key="SettingsSectionHeaderTextBlockStyle"
+            BasedOn="{StaticResource BodyStrongTextBlockStyle}"
+            TargetType="TextBlock">
+            <Style.Setters>
+                <Setter Property="Margin" Value="1,30,0,6" />
+                <Setter Property="AutomationProperties.HeadingLevel" Value="Level2" />
+            </Style.Setters>
+        </Style>
+    </Page.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <TextBlock
+            Text="{loc:Text Key=Settings.Title}"
+            Margin="36,24,36,0"
+            Style="{ThemeResource TitleTextBlockStyle}"
+            AutomationProperties.HeadingLevel="Level1" />
+
+        <ScrollView
+            Grid.Row="1"
+            Padding="36,0,36,36"
+            VerticalScrollBarVisibility="Auto"
+            VerticalScrollMode="Auto">
+            <StackPanel MaxWidth="1000" Spacing="{StaticResource SettingsCardSpacing}">
+                <StackPanel.ChildrenTransitions>
+                    <EntranceThemeTransition FromVerticalOffset="50" />
+                    <RepositionThemeTransition IsStaggeringEnabled="False" />
+                </StackPanel.ChildrenTransitions>
+
+                <TextBlock Text="{loc:Text Key=Settings.Section.Account}" Style="{StaticResource SettingsSectionHeaderTextBlockStyle}" />
+
+                <toolkit:SettingsCard
+                    Header="{x:Bind ViewModel.Email}"
+                    Description="{x:Bind ViewModel.AccountDescription}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE77B;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <Button
+                            Command="{x:Bind ViewModel.ChangePasswordCommand}"
+                            ToolTipService.ToolTip="{loc:Text Key=Settings.Account.ChangePasswordToolTip}"
+                            AutomationProperties.Name="{loc:Text Key=Settings.Account.ChangePassword}"
+                            Visibility="{x:Bind ViewModel.IsSimplenoteServer}">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBlock Text="{loc:Text Key=Settings.Account.ChangePassword}" />
+                                <FontIcon Glyph="&#xE8A7;" FontSize="12" AutomationProperties.AccessibilityView="Raw" />
+                            </StackPanel>
+                        </Button>
+                        <Button Content="{loc:Text Key=Settings.Account.LogOut}" Click="OnLogOutClick" />
+                        <Button
+                            Content="{loc:Text Key=Settings.Account.DeleteAccount}"
+                            Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                            Click="OnDeleteAccountClick"
+                            Visibility="{x:Bind ViewModel.IsSimplenoteServer}" />
+                    </StackPanel>
+                </toolkit:SettingsCard>
+
+                <TextBlock Text="{loc:Text Key=Settings.Section.Appearance}" Style="{StaticResource SettingsSectionHeaderTextBlockStyle}" />
+
+                <toolkit:SettingsCard Header="{loc:Text Key=Settings.Theme.Header}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE790;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <toolkit:Segmented SelectedIndex="{x:Bind ViewModel.ThemeIndex, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.Theme.Header}">
+                        <toolkit:SegmentedItem Content="{loc:Text Key=Settings.Theme.System}" ToolTipService.ToolTip="{loc:Text Key=Settings.Theme.SystemToolTip}" AutomationProperties.PositionInSet="1" AutomationProperties.SizeOfSet="3" />
+                        <toolkit:SegmentedItem Content="{loc:Text Key=Settings.Theme.Light}" AutomationProperties.PositionInSet="2" AutomationProperties.SizeOfSet="3" />
+                        <toolkit:SegmentedItem Content="{loc:Text Key=Settings.Theme.Dark}" AutomationProperties.PositionInSet="3" AutomationProperties.SizeOfSet="3" />
+                    </toolkit:Segmented>
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard Header="{loc:Text Key=Settings.Language.Header}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xF2B7;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ComboBox MinWidth="200" SelectedIndex="{x:Bind ViewModel.LanguageIndex, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.Language.Header}">
+                        <ComboBoxItem Content="{loc:Text Key=Settings.Language.System}" />
+                        <ComboBoxItem Content="English (United States)" />
+                        <ComboBoxItem Content="Italiano (Italia)" />
+                        <ComboBoxItem Content="Español (España)" />
+                    </ComboBox>
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard Header="{loc:Text Key=Settings.NoteList.Header}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE745;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ComboBox MinWidth="200" SelectedIndex="{x:Bind ViewModel.NoteListDisplayIndex, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.NoteList.Header}">
+                        <ComboBoxItem Content="{loc:Text Key=Settings.NoteList.TitleOnly}" />
+                        <ComboBoxItem Content="{loc:Text Key=Settings.NoteList.TitleAndPreview}" />
+                        <ComboBoxItem Content="{loc:Text Key=Settings.NoteList.ExpandedPreview}" />
+                    </ComboBox>
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard Header="{loc:Text Key=Settings.Sort.Header}" Description="{loc:Text Key=Settings.Sort.Description}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE8CB;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ComboBox MinWidth="200" SelectedIndex="{x:Bind ViewModel.SortOrderIndex, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.Sort.Header}">
+                        <ComboBoxItem Content="{loc:Text Key=Settings.Sort.NameAscending}" />
+                        <ComboBoxItem Content="{loc:Text Key=Settings.Sort.NameDescending}" />
+                        <ComboBoxItem Content="{loc:Text Key=Settings.Sort.CreatedNewest}" />
+                        <ComboBoxItem Content="{loc:Text Key=Settings.Sort.CreatedOldest}" />
+                        <ComboBoxItem Content="{loc:Text Key=Settings.Sort.ModifiedNewest}" />
+                        <ComboBoxItem Content="{loc:Text Key=Settings.Sort.ModifiedOldest}" />
+                    </ComboBox>
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard
+                    Header="{loc:Text Key=Settings.SortTags.Header}"
+                    Description="{loc:Text Key=Settings.SortTags.Description}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE8EC;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ToggleSwitch MinWidth="0" IsOn="{x:Bind ViewModel.SortTagsAlphabetically, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.SortTags.Header}" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard Header="{loc:Text Key=Settings.LineLength.Header}" Description="{loc:Text Key=Settings.LineLength.Description}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE8E4;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <toolkit:Segmented SelectedIndex="{x:Bind ViewModel.LineLengthIndex, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.LineLength.Header}">
+                        <toolkit:SegmentedItem Content="{loc:Text Key=Settings.LineLength.Narrow}" AutomationProperties.PositionInSet="1" AutomationProperties.SizeOfSet="2" />
+                        <toolkit:SegmentedItem Content="{loc:Text Key=Settings.LineLength.Wide}" AutomationProperties.PositionInSet="2" AutomationProperties.SizeOfSet="2" />
+                    </toolkit:Segmented>
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard Header="{loc:Text Key=Settings.TextSize.Header}" Description="{loc:Text Key=Settings.TextSize.Description}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE8E9;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <!-- The slider moves between the sizes in TextSizes, not between points: its
+                         value is an index, which is why the thumb needs a converter to say what size
+                         that is.
+
+                         A Slider only draws tick marks that are at least 20 pixels apart and
+                         silently drops the rest, so the number of sizes is what keeps the ticks
+                         complete at this width: eleven sizes are ten gaps of 25 pixels. Adding sizes
+                         means widening the slider or losing ticks. -->
+                    <Slider
+                        Minimum="0" Maximum="10"
+                        StepFrequency="1" SnapsTo="StepValues"
+                        TickFrequency="1" TickPlacement="Outside"
+                        Value="{x:Bind ViewModel.TextSizeIndex, Mode=TwoWay}"
+                        ThumbToolTipValueConverter="{StaticResource TextSizeToolTip}"
+                        MinWidth="250"
+                        AutomationProperties.Name="{loc:Text Key=Settings.TextSize.AutomationName}" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard Header="{loc:Text Key=Settings.CheckSpelling.Header}" Description="{loc:Text Key=Settings.CheckSpelling.Description}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xF87B;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <ToggleSwitch MinWidth="0" IsOn="{x:Bind ViewModel.CheckSpelling, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.CheckSpelling.Header}" />
+                </toolkit:SettingsCard>
+
+                <TextBlock Text="{loc:Text Key=Settings.Section.Markdown}" Style="{StaticResource SettingsSectionHeaderTextBlockStyle}" />
+
+                <toolkit:SettingsExpander Header="{loc:Text Key=Settings.MarkdownPreview.Header}" Description="{loc:Text Key=Settings.MarkdownPreview.Description}">
+                    <toolkit:SettingsExpander.HeaderIcon>
+                        <FontIcon Glyph="&#xE943;" />
+                    </toolkit:SettingsExpander.HeaderIcon>
+                    <toolkit:SettingsExpander.Items>
+                        <toolkit:SettingsCard
+                            Header="{loc:Text Key=Settings.ExtendedMarkdown.Header}"
+                            Description="{loc:Text Key=Settings.ExtendedMarkdown.Description}">
+                            <ToggleSwitch MinWidth="0" IsOn="{x:Bind ViewModel.UseExtendedMarkdown, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.ExtendedMarkdown.Header}" />
+                        </toolkit:SettingsCard>
+                        <toolkit:SettingsCard
+                            Header="{loc:Text Key=Settings.WebViewPreview.Header}"
+                            Description="{loc:Text Key=Settings.WebViewPreview.Description}">
+                            <ToggleSwitch MinWidth="0" IsOn="{x:Bind ViewModel.UseWebViewPreview, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.WebViewPreview.Header}" />
+                        </toolkit:SettingsCard>
+                    </toolkit:SettingsExpander.Items>
+                </toolkit:SettingsExpander>
+
+                <TextBlock Text="{loc:Text Key=Settings.Section.Tools}" Style="{StaticResource SettingsSectionHeaderTextBlockStyle}" />
+
+                <toolkit:SettingsCard
+                    x:Name="ImportCard"
+                    Header="{loc:Text Key=Settings.Import.Header}"
+                    Description="{loc:Text Key=Settings.Import.Description}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE8B5;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <Button Content="{loc:Text Key=Settings.Import.Button}" Click="OnImportClick" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsCard
+                    x:Name="ExportCard"
+                    Header="{loc:Text Key=Settings.Export.Header}"
+                    Description="{loc:Text Key=Settings.Export.Description}">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xEDE1;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                    <Button Content="{loc:Text Key=Settings.Export.Button}" Click="OnExportClick" />
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsExpander
+                    x:Name="WritingToolsCard"
+                    Header="{loc:Text Key=Settings.WritingTools.Header}"
+                    Description="{loc:Text Key=Settings.WritingTools.Description}">
+                    <toolkit:SettingsExpander.HeaderIcon>
+                        <FontIcon Glyph="&#xF6C7;" />
+                    </toolkit:SettingsExpander.HeaderIcon>
+                    <toolkit:SettingsExpander.Items>
+                        <toolkit:SettingsCard
+                            Header="{loc:Text Key=Settings.WritingTools.Show.Header}"
+                            Description="{loc:Text Key=Settings.WritingTools.Show.Description}">
+                            <ToggleSwitch MinWidth="0" IsOn="{x:Bind ViewModel.IsWritingToolsEnabled, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.WritingTools.Show.Header}" />
+                        </toolkit:SettingsCard>
+                        <toolkit:SettingsCard
+                            Header="{loc:Text Key=Settings.WritingTools.Models.Header}"
+                            Description="{loc:Text Key=Settings.WritingTools.Models.Description}">
+                            <Button Content="{loc:Text Key=Settings.WritingTools.Models.Manage}" Click="OnManageModelsClick" />
+                        </toolkit:SettingsCard>
+                        <toolkit:SettingsCard
+                            Header="{loc:Text Key=Settings.WritingTools.LoadAtStart.Header}"
+                            Description="{loc:Text Key=Settings.WritingTools.LoadAtStart.Description}">
+                            <ToggleSwitch MinWidth="0" IsOn="{x:Bind ViewModel.LoadWritingModelAtStart, Mode=TwoWay}" AutomationProperties.Name="{loc:Text Key=Settings.WritingTools.LoadAtStart.Header}" />
+                        </toolkit:SettingsCard>
+                    </toolkit:SettingsExpander.Items>
+                </toolkit:SettingsExpander>
+
+                <TextBlock Text="{loc:Text Key=Settings.Section.About}" Style="{StaticResource SettingsSectionHeaderTextBlockStyle}" />
+
+                <toolkit:SettingsCard
+                    Header="{loc:Text Key=Settings.Shortcuts.Header}"
+                    Description="{loc:Text Key=Settings.Shortcuts.Description}"
+                    IsClickEnabled="True"
+                    Click="OnShowShortcutsClick">
+                    <toolkit:SettingsCard.HeaderIcon>
+                        <FontIcon Glyph="&#xE765;" />
+                    </toolkit:SettingsCard.HeaderIcon>
+                </toolkit:SettingsCard>
+
+                <toolkit:SettingsExpander
+                    Header="FluentNote"
+                    Description="{x:Bind services:AppInfo.Tagline}"
+                    IsExpanded="True">
+                    <toolkit:SettingsExpander.HeaderIcon>
+                        <ImageIcon Source="ms-appx:///Assets/Square44x44Logo.targetsize-48_altform-unplated.png" AutomationProperties.AccessibilityView="Raw" />
+                    </toolkit:SettingsExpander.HeaderIcon>
+                    <TextBlock Text="{x:Bind services:AppInfo.Version}" IsTextSelectionEnabled="True" VerticalAlignment="Center" />
+                    <toolkit:SettingsExpander.Items>
+                        <toolkit:SettingsCard ContentAlignment="Left">
+                            <StackPanel Spacing="12" Margin="0,4">
+                                <StackPanel>
+                                    <TextBlock IsTextSelectionEnabled="True">
+                                        <Run Text="FluentNote" /> <Run Text="{x:Bind services:AppInfo.Version}" />
+                                    </TextBlock>
+                                    <TextBlock Text="{x:Bind services:AppInfo.Copyright}" />
+                                    <TextBlock
+                                        Text="{x:Bind services:AppInfo.Disclaimer}"
+                                        TextWrapping="Wrap"
+                                        Margin="0,4,0,0"
+                                        Style="{StaticResource CaptionTextBlockStyle}" />
+                                </StackPanel>
+                                <StackPanel>
+                                    <HyperlinkButton Content="{loc:Text Key=Settings.About.License}" NavigateUri="{x:Bind services:AppInfo.LicenseUri}" Padding="0,4" />
+                                    <HyperlinkButton Content="{loc:Text Key=Settings.About.Terms}" NavigateUri="{x:Bind services:AppInfo.SimplenoteTermsUri}" Padding="0,4" />
+                                    <HyperlinkButton Content="{loc:Text Key=Settings.About.Privacy}" NavigateUri="{x:Bind services:AppInfo.PrivacyUri}" Padding="0,4" />
+                                    <HyperlinkButton Content="{loc:Text Key=Settings.About.ThirdParty}" Click="OnLicensesClick" Padding="0,4" />
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                    <Button Content="{loc:Text Key=Settings.About.SendFeedback}" Click="OnReportProblemClick" />
+                                    <Button Content="{loc:Text Key=Settings.About.SourceCode}" Click="OnSourceCodeClick" />
+                                </StackPanel>
+                            </StackPanel>
+                        </toolkit:SettingsCard>
+                    </toolkit:SettingsExpander.Items>
+                </toolkit:SettingsExpander>
+            </StackPanel>
+        </ScrollView>
+    </Grid>
+</Page>

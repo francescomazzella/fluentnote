@@ -1,0 +1,1014 @@
+[
+ {
+  "name": "edit middle (replace lists)",
+  "from": {
+   "content": "Groceries\nmilk\nbread"
+  },
+  "to": {
+   "content": "Groceries\nmilk\neggs\nbread"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=15\t+eggs%0A\t=5"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "edit middle (list diffs)",
+  "from": {
+   "content": "Groceries\nmilk\nbread"
+  },
+  "to": {
+   "content": "Groceries\nmilk\neggs\nbread"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=15\t+eggs%0A\t=5"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "edit start (replace lists)",
+  "from": {
+   "content": "hello world"
+  },
+  "to": {
+   "content": "Hello world"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "-1\t+H\t=10"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "edit start (list diffs)",
+  "from": {
+   "content": "hello world"
+  },
+  "to": {
+   "content": "Hello world"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "-1\t+H\t=10"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "delete everything (replace lists)",
+  "from": {
+   "content": "gone"
+  },
+  "to": {
+   "content": ""
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "-4"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "delete everything (list diffs)",
+  "from": {
+   "content": "gone"
+  },
+  "to": {
+   "content": ""
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "-4"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "from empty (replace lists)",
+  "from": {
+   "content": ""
+  },
+  "to": {
+   "content": "new note"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "+new note"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "from empty (list diffs)",
+  "from": {
+   "content": ""
+  },
+  "to": {
+   "content": "new note"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "+new note"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "emoji (replace lists)",
+  "from": {
+   "content": "smile 😀 here"
+  },
+  "to": {
+   "content": "smile 😀😀 there 🎉"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=8\t+%F0%9F%98%80\t=1\t+t\t=4\t+ %F0%9F%8E%89"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "emoji (list diffs)",
+  "from": {
+   "content": "smile 😀 here"
+  },
+  "to": {
+   "content": "smile 😀😀 there 🎉"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=8\t+%F0%9F%98%80\t=1\t+t\t=4\t+ %F0%9F%8E%89"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "emoji replaced (replace lists)",
+  "from": {
+   "content": "a😀b"
+  },
+  "to": {
+   "content": "a😃b"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=1\t-2\t+%F0%9F%98%83\t=1"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "emoji replaced (list diffs)",
+  "from": {
+   "content": "a😀b"
+  },
+  "to": {
+   "content": "a😃b"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=1\t-2\t+%F0%9F%98%83\t=1"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "accents and cjk (replace lists)",
+  "from": {
+   "content": "café naïve"
+  },
+  "to": {
+   "content": "Café naïveté 日本語"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "-1\t+C\t=9\t+t%C3%A9 %E6%97%A5%E6%9C%AC%E8%AA%9E"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "accents and cjk (list diffs)",
+  "from": {
+   "content": "café naïve"
+  },
+  "to": {
+   "content": "Café naïveté 日本語"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "-1\t+C\t=9\t+t%C3%A9 %E6%97%A5%E6%9C%AC%E8%AA%9E"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "reserved characters (replace lists)",
+  "from": {
+   "content": "a/b?c#d"
+  },
+  "to": {
+   "content": "a/b?c#d %20 %25 & = + $ , ; : @ ~ ' ( ) *"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=7\t+ %2520 %2525 & = + $ , ; : @ ~ ' ( ) *"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "reserved characters (list diffs)",
+  "from": {
+   "content": "a/b?c#d"
+  },
+  "to": {
+   "content": "a/b?c#d %20 %25 & = + $ , ; : @ ~ ' ( ) *"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=7\t+ %2520 %2525 & = + $ , ; : @ ~ ' ( ) *"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "crlf (replace lists)",
+  "from": {
+   "content": "one\r\ntwo"
+  },
+  "to": {
+   "content": "one\r\ntwo\r\nthree"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=8\t+%0D%0Athree"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "crlf (list diffs)",
+  "from": {
+   "content": "one\r\ntwo"
+  },
+  "to": {
+   "content": "one\r\ntwo\r\nthree"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=8\t+%0D%0Athree"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "long (replace lists)",
+  "from": {
+   "content": "Line one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\n"
+  },
+  "to": {
+   "content": "Line zero\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nend"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=5\t+zer\t=1\t-2\t=1792\t+end"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "long (list diffs)",
+  "from": {
+   "content": "Line one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\n"
+  },
+  "to": {
+   "content": "Line zero\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nLine one\nend"
+  },
+  "diff": {
+   "content": {
+    "o": "d",
+    "v": "=5\t+zer\t=1\t-2\t=1792\t+end"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "fields (replace lists)",
+  "from": {
+   "content": "x",
+   "deleted": false,
+   "systemTags": [],
+   "modificationDate": 1700000000.5
+  },
+  "to": {
+   "content": "x",
+   "deleted": true,
+   "systemTags": [
+    "pinned"
+   ],
+   "modificationDate": 1700000100.25,
+   "publishURL": ""
+  },
+  "diff": {
+   "deleted": {
+    "o": "r",
+    "v": true
+   },
+   "systemTags": {
+    "o": "r",
+    "v": [
+     "pinned"
+    ]
+   },
+   "modificationDate": {
+    "o": "r",
+    "v": 1700000100.25
+   },
+   "publishURL": {
+    "o": "+",
+    "v": ""
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "fields (list diffs)",
+  "from": {
+   "content": "x",
+   "deleted": false,
+   "systemTags": [],
+   "modificationDate": 1700000000.5
+  },
+  "to": {
+   "content": "x",
+   "deleted": true,
+   "systemTags": [
+    "pinned"
+   ],
+   "modificationDate": 1700000100.25,
+   "publishURL": ""
+  },
+  "diff": {
+   "deleted": {
+    "o": "r",
+    "v": true
+   },
+   "systemTags": {
+    "o": "L",
+    "v": {
+     "0": {
+      "o": "+",
+      "v": "pinned"
+     }
+    }
+   },
+   "modificationDate": {
+    "o": "r",
+    "v": 1700000100.25
+   },
+   "publishURL": {
+    "o": "+",
+    "v": ""
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "removed field (replace lists)",
+  "from": {
+   "content": "x",
+   "shareURL": "abc"
+  },
+  "to": {
+   "content": "x"
+  },
+  "diff": {
+   "shareURL": {
+    "o": "-"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "removed field (list diffs)",
+  "from": {
+   "content": "x",
+   "shareURL": "abc"
+  },
+  "to": {
+   "content": "x"
+  },
+  "diff": {
+   "shareURL": {
+    "o": "-"
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "nested object (replace lists)",
+  "from": {
+   "meta": {
+    "a": 1,
+    "b": {
+     "c": "deep"
+    }
+   }
+  },
+  "to": {
+   "meta": {
+    "a": 2,
+    "b": {
+     "c": "deeper",
+     "d": true
+    }
+   }
+  },
+  "diff": {
+   "meta": {
+    "o": "O",
+    "v": {
+     "a": {
+      "o": "r",
+      "v": 2
+     },
+     "b": {
+      "o": "O",
+      "v": {
+       "c": {
+        "o": "d",
+        "v": "=4\t+er"
+       },
+       "d": {
+        "o": "+",
+        "v": true
+       }
+      }
+     }
+    }
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "nested object (list diffs)",
+  "from": {
+   "meta": {
+    "a": 1,
+    "b": {
+     "c": "deep"
+    }
+   }
+  },
+  "to": {
+   "meta": {
+    "a": 2,
+    "b": {
+     "c": "deeper",
+     "d": true
+    }
+   }
+  },
+  "diff": {
+   "meta": {
+    "o": "O",
+    "v": {
+     "a": {
+      "o": "r",
+      "v": 2
+     },
+     "b": {
+      "o": "O",
+      "v": {
+       "c": {
+        "o": "d",
+        "v": "=4\t+er"
+       },
+       "d": {
+        "o": "+",
+        "v": true
+       }
+      }
+     }
+    }
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "tags added (replace lists)",
+  "from": {
+   "tags": [
+    "home"
+   ]
+  },
+  "to": {
+   "tags": [
+    "home",
+    "work",
+    "travel"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "r",
+    "v": [
+     "home",
+     "work",
+     "travel"
+    ]
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "tags added (list diffs)",
+  "from": {
+   "tags": [
+    "home"
+   ]
+  },
+  "to": {
+   "tags": [
+    "home",
+    "work",
+    "travel"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "L",
+    "v": {
+     "1": {
+      "o": "+",
+      "v": "work"
+     },
+     "2": {
+      "o": "+",
+      "v": "travel"
+     }
+    }
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "tags removed (replace lists)",
+  "from": {
+   "tags": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  "to": {
+   "tags": [
+    "a",
+    "c"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "r",
+    "v": [
+     "a",
+     "c"
+    ]
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "tags removed (list diffs)",
+  "from": {
+   "tags": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ]
+  },
+  "to": {
+   "tags": [
+    "a",
+    "c"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "L",
+    "v": {
+     "1": {
+      "o": "d",
+      "v": "-1\t+c"
+     },
+     "2": {
+      "o": "-"
+     },
+     "3": {
+      "o": "-"
+     }
+    }
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "tag renamed (replace lists)",
+  "from": {
+   "tags": [
+    "a",
+    "Work",
+    "c"
+   ]
+  },
+  "to": {
+   "tags": [
+    "a",
+    "work",
+    "c"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "r",
+    "v": [
+     "a",
+     "work",
+     "c"
+    ]
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "tag renamed (list diffs)",
+  "from": {
+   "tags": [
+    "a",
+    "Work",
+    "c"
+   ]
+  },
+  "to": {
+   "tags": [
+    "a",
+    "work",
+    "c"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "L",
+    "v": {
+     "1": {
+      "o": "d",
+      "v": "-1\t+w\t=3"
+     }
+    }
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "many tags (replace lists)",
+  "from": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "t11",
+    "t12"
+   ]
+  },
+  "to": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "r",
+    "v": [
+     "t0",
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t5",
+     "t6",
+     "t7",
+     "t8"
+    ]
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "many tags (list diffs)",
+  "from": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "t11",
+    "t12"
+   ]
+  },
+  "to": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "L",
+    "v": {
+     "9": {
+      "o": "-"
+     },
+     "10": {
+      "o": "-"
+     },
+     "11": {
+      "o": "-"
+     },
+     "12": {
+      "o": "-"
+     }
+    }
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "many tags added (replace lists)",
+  "from": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8"
+   ]
+  },
+  "to": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "t11",
+    "t12"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "r",
+    "v": [
+     "t0",
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t5",
+     "t6",
+     "t7",
+     "t8",
+     "t9",
+     "t10",
+     "t11",
+     "t12"
+    ]
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "many tags added (list diffs)",
+  "from": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8"
+   ]
+  },
+  "to": {
+   "tags": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "t11",
+    "t12"
+   ]
+  },
+  "diff": {
+   "tags": {
+    "o": "L",
+    "v": {
+     "9": {
+      "o": "+",
+      "v": "t9"
+     },
+     "10": {
+      "o": "+",
+      "v": "t10"
+     },
+     "11": {
+      "o": "+",
+      "v": "t11"
+     },
+     "12": {
+      "o": "+",
+      "v": "t12"
+     }
+    }
+   }
+  },
+  "referenceBroken": true
+ },
+ {
+  "name": "list of objects (replace lists)",
+  "from": {
+   "items": [
+    {
+     "n": "a"
+    },
+    {
+     "n": "b"
+    }
+   ]
+  },
+  "to": {
+   "items": [
+    {
+     "n": "a"
+    },
+    {
+     "n": "B",
+     "x": 1
+    },
+    {
+     "n": "c"
+    }
+   ]
+  },
+  "diff": {
+   "items": {
+    "o": "r",
+    "v": [
+     {
+      "n": "a"
+     },
+     {
+      "n": "B",
+      "x": 1
+     },
+     {
+      "n": "c"
+     }
+    ]
+   }
+  },
+  "referenceBroken": false
+ },
+ {
+  "name": "list of objects (list diffs)",
+  "from": {
+   "items": [
+    {
+     "n": "a"
+    },
+    {
+     "n": "b"
+    }
+   ]
+  },
+  "to": {
+   "items": [
+    {
+     "n": "a"
+    },
+    {
+     "n": "B",
+     "x": 1
+    },
+    {
+     "n": "c"
+    }
+   ]
+  },
+  "diff": {
+   "items": {
+    "o": "L",
+    "v": {
+     "1": {
+      "o": "O",
+      "v": {
+       "n": {
+        "o": "d",
+        "v": "-1\t+B"
+       },
+       "x": {
+        "o": "+",
+        "v": 1
+       }
+      }
+     },
+     "2": {
+      "o": "+",
+      "v": {
+       "n": "c"
+      }
+     }
+    }
+   }
+  },
+  "referenceBroken": false
+ }
+]

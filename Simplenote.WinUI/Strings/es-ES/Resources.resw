@@ -1,0 +1,1634 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="Settings.Section.Account" xml:space="preserve">
+    <value>Cuenta</value>
+  </data>
+  <data name="Settings.Section.Appearance" xml:space="preserve">
+    <value>Apariencia y comportamiento</value>
+  </data>
+  <data name="Settings.Section.Markdown" xml:space="preserve">
+    <value>Markdown</value>
+  </data>
+  <data name="Settings.Section.Tools" xml:space="preserve">
+    <value>Herramientas</value>
+  </data>
+  <data name="Settings.Section.About" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="Settings.Account.SimplenoteDescription" xml:space="preserve">
+    <value>Cuenta de Simplenote</value>
+  </data>
+  <data name="Settings.Account.CustomServerDescription" xml:space="preserve">
+    <value>Se sincroniza con {server}. Para cambiar de servidor, cierra sesión y vuelve a iniciarla.</value>
+    <comment>{server} is the address of the self-hosted server, such as notes.example.com.</comment>
+  </data>
+  <data name="Settings.Account.ChangePassword" xml:space="preserve">
+    <value>Cambiar contraseña</value>
+  </data>
+  <data name="Settings.Account.ChangePasswordToolTip" xml:space="preserve">
+    <value>Abre Simplenote en el navegador</value>
+  </data>
+  <data name="Settings.Account.LogOut" xml:space="preserve">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="Settings.Account.DeleteAccount" xml:space="preserve">
+    <value>Eliminar cuenta</value>
+  </data>
+  <data name="Settings.Theme.Header" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings.Theme.System" xml:space="preserve">
+    <value>Sistema</value>
+    <comment>Theme that follows the Windows setting.</comment>
+  </data>
+  <data name="Settings.Theme.SystemToolTip" xml:space="preserve">
+    <value>Seguir la configuración de Windows</value>
+  </data>
+  <data name="Settings.Theme.Light" xml:space="preserve">
+    <value>Claro</value>
+  </data>
+  <data name="Settings.Theme.Dark" xml:space="preserve">
+    <value>Oscuro</value>
+  </data>
+  <data name="Settings.Language.Header" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="Settings.Language.System" xml:space="preserve">
+    <value>Usar el idioma de Windows</value>
+    <comment>Language that follows the Windows setting.</comment>
+  </data>
+  <data name="Settings.NoteList.Header" xml:space="preserve">
+    <value>Lista de notas</value>
+  </data>
+  <data name="Settings.NoteList.TitleOnly" xml:space="preserve">
+    <value>Solo título</value>
+  </data>
+  <data name="Settings.NoteList.TitleAndPreview" xml:space="preserve">
+    <value>Título y vista previa</value>
+  </data>
+  <data name="Settings.NoteList.ExpandedPreview" xml:space="preserve">
+    <value>Vista previa ampliada</value>
+  </data>
+  <data name="Settings.Sort.Header" xml:space="preserve">
+    <value>Ordenar notas por</value>
+  </data>
+  <data name="Settings.Sort.Description" xml:space="preserve">
+    <value>Las notas fijadas permanecen arriba</value>
+  </data>
+  <data name="Settings.Sort.NameAscending" xml:space="preserve">
+    <value>Nombre: A-Z</value>
+  </data>
+  <data name="Settings.Sort.NameDescending" xml:space="preserve">
+    <value>Nombre: Z-A</value>
+  </data>
+  <data name="Settings.Sort.CreatedNewest" xml:space="preserve">
+    <value>Creación: más recientes</value>
+  </data>
+  <data name="Settings.Sort.CreatedOldest" xml:space="preserve">
+    <value>Creación: más antiguas</value>
+  </data>
+  <data name="Settings.Sort.ModifiedNewest" xml:space="preserve">
+    <value>Modificación: más recientes</value>
+  </data>
+  <data name="Settings.Sort.ModifiedOldest" xml:space="preserve">
+    <value>Modificación: más antiguas</value>
+  </data>
+  <data name="Settings.SortTags.Header" xml:space="preserve">
+    <value>Ordenar etiquetas alfabéticamente</value>
+  </data>
+  <data name="Settings.SortTags.Description" xml:space="preserve">
+    <value>De lo contrario, las etiquetas mantienen el orden en que las arrastres, igual en todos tus dispositivos</value>
+  </data>
+  <data name="Settings.LineLength.Header" xml:space="preserve">
+    <value>Anchura de línea</value>
+  </data>
+  <data name="Settings.LineLength.Description" xml:space="preserve">
+    <value>Anchura máxima del texto de las notas</value>
+  </data>
+  <data name="Settings.LineLength.Narrow" xml:space="preserve">
+    <value>Estrecha</value>
+  </data>
+  <data name="Settings.LineLength.Wide" xml:space="preserve">
+    <value>Ancha</value>
+  </data>
+  <data name="Settings.TextSize.Header" xml:space="preserve">
+    <value>Tamaño del texto</value>
+  </data>
+  <data name="Settings.TextSize.Description" xml:space="preserve">
+    <value>También puedes cambiarlo con Ctrl y + o -, y restablecerlo con Ctrl+0</value>
+  </data>
+  <data name="Settings.TextSize.AutomationName" xml:space="preserve">
+    <value>Tamaño del texto</value>
+    <comment>Screen reader name for the text size slider.</comment>
+  </data>
+  <data name="Settings.CheckSpelling.Header" xml:space="preserve">
+    <value>Revisión ortográfica</value>
+  </data>
+  <data name="Settings.CheckSpelling.Description" xml:space="preserve">
+    <value>Subraya las palabras mal escritas en la nota según los idiomas configurados en Windows</value>
+  </data>
+  <data name="Settings.MarkdownPreview.Header" xml:space="preserve">
+    <value>Vista previa de Markdown</value>
+  </data>
+  <data name="Settings.MarkdownPreview.Description" xml:space="preserve">
+    <value>Cómo aparecen en la vista previa las notas con Markdown activado</value>
+  </data>
+  <data name="Settings.ExtendedMarkdown.Header" xml:space="preserve">
+    <value>Markdown ampliado</value>
+  </data>
+  <data name="Settings.ExtendedMarkdown.Description" xml:space="preserve">
+    <value>Muestra ==resaltados==, ~subíndices~, ^superíndices^, ++subrayados++, notas al pie y listas con letras o números romanos. Las aplicaciones de Simplenote los muestran como texto sin formato; desactiva esta opción para ver las notas como en esas aplicaciones.</value>
+    <comment>The ==, ~, ^ and ++ markers are Markdown syntax and must not be translated.</comment>
+  </data>
+  <data name="Settings.WebViewPreview.Header" xml:space="preserve">
+    <value>Usar WebView para Markdown</value>
+  </data>
+  <data name="Settings.WebViewPreview.Description" xml:space="preserve">
+    <value>Muestra la vista previa como una página web (Microsoft Edge WebView2) en lugar de usar WinUI, para poder seleccionar todo el texto a la vez. La impresión siempre utiliza WinUI.</value>
+  </data>
+  <data name="Settings.Import.Header" xml:space="preserve">
+    <value>Importar notas</value>
+  </data>
+  <data name="Settings.Import.Description" xml:space="preserve">
+    <value>Una exportación de Simplenote (.zip o .json), una exportación de Evernote (.enex) o archivos de texto y Markdown</value>
+  </data>
+  <data name="Settings.Import.Button" xml:space="preserve">
+    <value>Importar…</value>
+  </data>
+  <data name="Settings.Export.Header" xml:space="preserve">
+    <value>Exportar notas</value>
+  </data>
+  <data name="Settings.Export.Description" xml:space="preserve">
+    <value>Un archivo .zip con un archivo de texto por nota, compatible con la importación de Simplenote</value>
+  </data>
+  <data name="Settings.Export.Button" xml:space="preserve">
+    <value>Exportar…</value>
+  </data>
+  <data name="Settings.Shortcuts.Header" xml:space="preserve">
+    <value>Atajos de teclado</value>
+  </data>
+  <data name="Settings.Shortcuts.Description" xml:space="preserve">
+    <value>Muéstralos en cualquier momento con Ctrl+/ o F1</value>
+  </data>
+  <data name="Settings.About.License" xml:space="preserve">
+    <value>Licencia: GNU Affero General Public License 3.0</value>
+    <comment>The licence name is not translated.</comment>
+  </data>
+  <data name="Settings.About.Terms" xml:space="preserve">
+    <value>Condiciones de servicio de Simplenote</value>
+  </data>
+  <data name="Settings.About.Privacy" xml:space="preserve">
+    <value>Declaración de privacidad de FluentNote</value>
+    <comment>FluentNote is the product name and is not translated.</comment>
+  </data>
+  <data name="Settings.About.ThirdParty" xml:space="preserve">
+    <value>Reconocimientos del software de terceros</value>
+  </data>
+  <data name="Settings.About.SendFeedback" xml:space="preserve">
+    <value>Enviar comentarios</value>
+  </data>
+  <data name="Settings.About.SourceCode" xml:space="preserve">
+    <value>Código fuente</value>
+  </data>
+  <data name="Login.Title.LogIn" xml:space="preserve">
+    <value>Iniciar sesión</value>
+  </data>
+  <data name="Login.Title.SignUp" xml:space="preserve">
+    <value>Registrarse</value>
+  </data>
+  <data name="Login.Tagline" xml:space="preserve">
+    <value>Tus notas de Simplenote, a la medida de Windows.</value>
+  </data>
+  <data name="Login.Email.Placeholder" xml:space="preserve">
+    <value>Correo electrónico</value>
+  </data>
+  <data name="Login.Code.Placeholder" xml:space="preserve">
+    <value>Código de 6 caracteres recibido por correo</value>
+  </data>
+  <data name="Login.Code.AutomationName" xml:space="preserve">
+    <value>Código recibido por correo</value>
+    <comment>Name read out for the box that takes the login code.</comment>
+  </data>
+  <data name="Login.Password.Placeholder" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="Login.Submit.LogIn" xml:space="preserve">
+    <value>Iniciar sesión</value>
+  </data>
+  <data name="Login.Submit.SignUp" xml:space="preserve">
+    <value>Registrarse</value>
+  </data>
+  <data name="Login.Submit.LogInWithEmail" xml:space="preserve">
+    <value>Iniciar sesión por correo</value>
+  </data>
+  <data name="Login.CodeSent" xml:space="preserve">
+    <value>Hemos enviado un código a {email}. Revisa la carpeta de spam si no llega en unos minutos.</value>
+    <comment>{email} is the address the code was sent to.</comment>
+  </data>
+  <data name="Login.UseDifferentEmail" xml:space="preserve">
+    <value>Usar otro correo electrónico</value>
+  </data>
+  <data name="Login.ResendCode" xml:space="preserve">
+    <value>Reenviar código</value>
+  </data>
+  <data name="Login.ResendCodeCountdown" xml:space="preserve">
+    <value>Reenviar código ({seconds})</value>
+    <comment>{seconds} counts down before the code can be sent again.</comment>
+  </data>
+  <data name="Login.SignupSent" xml:space="preserve">
+    <value>Hemos enviado un correo a {email}. Abre el enlace para terminar de crear tu cuenta; Simplenote iniciará sesión aquí automáticamente.</value>
+    <comment>{email} is the address the sign-up link was sent to.</comment>
+  </data>
+  <data name="Login.EmailHint" xml:space="preserve">
+    <value>Te enviaremos un código para iniciar sesión,
+o puedes &lt;a id="manual"&gt;iniciar sesión manualmente&lt;/a&gt;.</value>
+    <comment>The &lt;a&gt; part is a link; move it if the sentence reads better elsewhere.</comment>
+  </data>
+  <data name="Login.LogInWithEmailLink" xml:space="preserve">
+    <value>&lt;a&gt;Iniciar sesión por correo&lt;/a&gt;</value>
+    <comment>The whole sentence is the link.</comment>
+  </data>
+  <data name="Login.ForgotPassword" xml:space="preserve">
+    <value>&lt;a href="https://app.simplenote.com/forgot/"&gt;¿Has olvidado tu contraseña?&lt;/a&gt;</value>
+    <comment>The whole sentence is a link to Simplenote's password reset page.</comment>
+  </data>
+  <data name="Login.SignUpPrompt" xml:space="preserve">
+    <value>¿No tienes cuenta? &lt;a&gt;Regístrate&lt;/a&gt;.</value>
+    <comment>The &lt;a&gt; part is a link.</comment>
+  </data>
+  <data name="Login.LogInPrompt" xml:space="preserve">
+    <value>¿Ya tienes cuenta? &lt;a&gt;Inicia sesión&lt;/a&gt;.</value>
+    <comment>The &lt;a&gt; part is a link.</comment>
+  </data>
+  <data name="Login.UseOwnServer" xml:space="preserve">
+    <value>Usar tu propio servidor</value>
+  </data>
+  <data name="Login.Server.Header" xml:space="preserve">
+    <value>Servidor</value>
+  </data>
+  <data name="Login.Server.Placeholder" xml:space="preserve">
+    <value>sync.ejemplo.com o localhost:5000</value>
+  </data>
+  <data name="Login.Server.Description" xml:space="preserve">
+    <value>Un servidor propio que funciona como Simperium, el servicio de sincronización de Simplenote. Contrae esta sección o déjalo en blanco para usar Simplenote. Deja también vacíos el ID de aplicación y la clave API, salvo que tu servidor los requiera.</value>
+  </data>
+  <data name="Login.ServerAppId.Header" xml:space="preserve">
+    <value>ID de aplicación</value>
+  </data>
+  <data name="Login.ServerApiKey.Header" xml:space="preserve">
+    <value>Clave API</value>
+  </data>
+  <data name="Login.Optional.Placeholder" xml:space="preserve">
+    <value>Opcional</value>
+  </data>
+  <data name="Login.Error.EmailRequired" xml:space="preserve">
+    <value>Introduce tu dirección de correo electrónico.</value>
+  </data>
+  <data name="Login.Error.CodeFormat" xml:space="preserve">
+    <value>El código debe tener 6 letras o números.</value>
+  </data>
+  <data name="Login.Error.InvalidCredentials" xml:space="preserve">
+    <value>Nombre de usuario o contraseña incorrectos.</value>
+  </data>
+  <data name="Login.Error.CompromisedPassword" xml:space="preserve">
+    <value>Esta contraseña ha aparecido en una filtración de datos. Cámbiala.</value>
+  </data>
+  <data name="Login.Error.VerificationRequired" xml:space="preserve">
+    <value>Verifica tu dirección de correo electrónico antes de iniciar sesión.</value>
+  </data>
+  <data name="Login.Error.TooManyAttempts" xml:space="preserve">
+    <value>Demasiados intentos de inicio de sesión. Vuelve a intentarlo más tarde.</value>
+  </data>
+  <data name="Login.Error.Unknown" xml:space="preserve">
+    <value>Se ha producido un error desconocido. Vuelve a intentarlo.</value>
+  </data>
+  <data name="Login.Error.SignupFailed" xml:space="preserve">
+    <value>No se pudo iniciar el registro. Vuelve a intentarlo.</value>
+  </data>
+  <data name="Login.Error.SignupNotAllowed" xml:space="preserve">
+    <value>Este servidor no acepta cuentas nuevas. Pídela a quien lo administra.</value>
+  </data>
+  <data name="Login.Error.PasswordTooShort" xml:space="preserve">
+    <value>Elige una contraseña de al menos 8 caracteres.</value>
+  </data>
+  <data name="Login.Error.AccountExists" xml:space="preserve">
+    <value>Ya existe una cuenta con este correo en este servidor.</value>
+  </data>
+  <data name="Login.Error.InvalidCode" xml:space="preserve">
+    <value>Código de verificación incorrecto. Revisa tu correo y vuelve a intentarlo.</value>
+  </data>
+  <data name="Login.Error.LogInFailed" xml:space="preserve">
+    <value>Se ha producido un error al iniciar sesión. Vuelve a intentarlo.</value>
+  </data>
+  <data name="Login.Error.Unreachable" xml:space="preserve">
+    <value>No se puede conectar al servidor. Comprueba tu conexión a Internet e inténtalo de nuevo.</value>
+  </data>
+  <data name="Login.Error.TooManyCodeRequests" xml:space="preserve">
+    <value>Demasiadas solicitudes. Espera un poco antes de pedir otro código.</value>
+  </data>
+  <data name="Login.Error.ResendFailed" xml:space="preserve">
+    <value>No se pudo enviar otro código. Inténtalo de nuevo.</value>
+  </data>
+  <data name="Login.Error.ServerAddressRequired" xml:space="preserve">
+    <value>Introduce la dirección del servidor, como sync.ejemplo.com o https://ejemplo.com/simperium. HTTP sin cifrar solo funciona con un servidor de este PC (localhost).</value>
+  </data>
+  <data name="Login.Error.CustomServerUnreachable" xml:space="preserve">
+    <value>No se puede conectar a {server}. Comprueba que el servidor esté en funcionamiento y que la dirección sea correcta, incluido el puerto si corresponde (por ejemplo, localhost:5000).</value>
+    <comment>{server} is the address that was tried.</comment>
+  </data>
+  <data name="Main.Search.ShowingNearMatches" xml:space="preserve">
+    <value>No hay coincidencias exactas. Se muestran notas similares.</value>
+  </data>
+  <data name="Main.ContextMenu.PinToTop" xml:space="preserve">
+    <value>{count, plural, one {Fijar arriba} other {Fijar # notas arriba}}</value>
+    <comment>One resource for both forms: which categories a language needs, and where the number goes, is the translator's decision. # is the count.</comment>
+  </data>
+  <data name="Main.ContextMenu.CopyInternalLink" xml:space="preserve">
+    <value>Copiar enlace interno</value>
+  </data>
+  <data name="Main.ContextMenu.Duplicate" xml:space="preserve">
+    <value>Duplicar</value>
+  </data>
+  <data name="Main.ContextMenu.Restore" xml:space="preserve">
+    <value>{count, plural, one {Restaurar} other {Restaurar # notas}}</value>
+    <comment>One resource for both forms: which categories a language needs, and where the number goes, is the translator's decision. # is the count.</comment>
+  </data>
+  <data name="Main.ContextMenu.MoveToTrash" xml:space="preserve">
+    <value>{count, plural, one {Mover a la papelera} other {Mover # notas a la papelera}}</value>
+    <comment>One resource for both forms: which categories a language needs, and where the number goes, is the translator's decision. # is the count.</comment>
+  </data>
+  <data name="Main.ContextMenu.DeleteForever" xml:space="preserve">
+    <value>{count, plural, one {Eliminar definitivamente} other {Eliminar definitivamente # notas}}</value>
+    <comment>One resource for both forms: which categories a language needs, and where the number goes, is the translator's decision. # is the count.</comment>
+  </data>
+  <data name="Main.Badge.ChangedOnAnotherDevice" xml:space="preserve">
+    <value>Modificada en otro dispositivo</value>
+  </data>
+  <data name="Main.CommandBar.ShowNotes" xml:space="preserve">
+    <value>Mostrar notas</value>
+  </data>
+  <data name="Main.CommandBar.Preview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+  <data name="Main.CommandBar.PreviewToolTip" xml:space="preserve">
+    <value>Vista previa (Ctrl+Mayús+P)</value>
+  </data>
+  <data name="Main.CommandBar.InsertChecklist" xml:space="preserve">
+    <value>Insertar lista de verificación</value>
+  </data>
+  <data name="Main.CommandBar.InsertChecklistToolTip" xml:space="preserve">
+    <value>Insertar lista de verificación (Ctrl+Mayús+C)</value>
+  </data>
+  <data name="Main.CommandBar.History" xml:space="preserve">
+    <value>Historial</value>
+  </data>
+  <data name="Main.CommandBar.HistoryToolTip" xml:space="preserve">
+    <value>Historial (Ctrl+Mayús+H)</value>
+  </data>
+  <data name="Main.CommandBar.Metrics" xml:space="preserve">
+    <value>Estadísticas</value>
+  </data>
+  <data name="Main.CommandBar.MetricsToolTip" xml:space="preserve">
+    <value>Estadísticas (Ctrl+Mayús+M)</value>
+  </data>
+  <data name="Main.Metrics.Modified" xml:space="preserve">
+    <value>Modificada</value>
+  </data>
+  <data name="Main.Metrics.Created" xml:space="preserve">
+    <value>Creada</value>
+  </data>
+  <data name="Main.Metrics.LastSynced" xml:space="preserve">
+    <value>Última sincronización</value>
+  </data>
+  <data name="Main.Metrics.Words" xml:space="preserve">
+    <value>Palabras</value>
+  </data>
+  <data name="Main.Metrics.Characters" xml:space="preserve">
+    <value>Caracteres</value>
+  </data>
+  <data name="Main.Metrics.ReferencedIn" xml:space="preserve">
+    <value>Referenciada en</value>
+  </data>
+  <data name="Main.CommandBar.PinToTop" xml:space="preserve">
+    <value>Fijar arriba</value>
+  </data>
+  <data name="Main.CommandBar.Markdown" xml:space="preserve">
+    <value>Markdown</value>
+  </data>
+  <data name="Main.CommandBar.PublishToTheWeb" xml:space="preserve">
+    <value>Publicar en la web</value>
+  </data>
+  <data name="Main.CommandBar.Print" xml:space="preserve">
+    <value>Imprimir</value>
+  </data>
+  <data name="Main.CommandBar.MoveToTrash" xml:space="preserve">
+    <value>Mover a la papelera</value>
+  </data>
+  <data name="Main.FindReplace.FindInNote" xml:space="preserve">
+    <value>Buscar en la nota</value>
+  </data>
+  <data name="Main.FindReplace.ReplaceAutomationName" xml:space="preserve">
+    <value>Mostrar sustitución</value>
+  </data>
+  <data name="Main.FindReplace.PreviousMatch" xml:space="preserve">
+    <value>Anterior (Mayús+Intro o Mayús+F3)</value>
+  </data>
+  <data name="Main.FindReplace.PreviousMatchAutomationName" xml:space="preserve">
+    <value>Coincidencia anterior</value>
+  </data>
+  <data name="Main.FindReplace.NextMatchAutomationName" xml:space="preserve">
+    <value>Coincidencia siguiente</value>
+  </data>
+  <data name="Main.FindReplace.NextMatch" xml:space="preserve">
+    <value>Siguiente (Intro o F3)</value>
+  </data>
+  <data name="Main.FindReplace.CloseFindAutomationName" xml:space="preserve">
+    <value>Cerrar búsqueda</value>
+  </data>
+  <data name="Main.FindReplace.CloseFind" xml:space="preserve">
+    <value>Cerrar (Esc)</value>
+  </data>
+  <data name="Main.FindReplace.ReplaceWith" xml:space="preserve">
+    <value>Sustituir por</value>
+  </data>
+  <data name="Main.FindReplace.ReplaceCurrent" xml:space="preserve">
+    <value>Sustituir</value>
+  </data>
+  <data name="Main.FindReplace.ReplaceAll" xml:space="preserve">
+    <value>Sustituir todo</value>
+  </data>
+  <data name="Main.FindReplace.ReplaceAllToolTip" xml:space="preserve">
+    <value>Sustituir todas las coincidencias de la nota</value>
+  </data>
+  <data name="Main.FindReplace.ReplaceCurrentToolTip" xml:space="preserve">
+    <value>Sustituir esta coincidencia e ir a la siguiente (Intro)</value>
+  </data>
+  <data name="Main.FindReplace.Replace" xml:space="preserve">
+    <value>Sustituir (Ctrl+H)</value>
+  </data>
+  <data name="Main.History.VersionAutomationName" xml:space="preserve">
+    <value>Versión</value>
+  </data>
+  <data name="Main.History.LoadingOlderVersions" xml:space="preserve">
+    <value>Cargando versiones anteriores</value>
+  </data>
+  <data name="Main.History.Restore" xml:space="preserve">
+    <value>Restaurar</value>
+  </data>
+  <data name="Main.History.RestoreToolTip" xml:space="preserve">
+    <value>Restaurar el texto de esta versión en la nota</value>
+  </data>
+  <data name="Main.History.CloseToolTip" xml:space="preserve">
+    <value>Cerrar historial (Esc)</value>
+  </data>
+  <data name="Main.History.CloseAutomationName" xml:space="preserve">
+    <value>Cerrar historial</value>
+  </data>
+  <data name="Main.Selection.AddTag" xml:space="preserve">
+    <value>Añadir etiqueta</value>
+  </data>
+  <data name="Main.Selection.TagToAddAutomationName" xml:space="preserve">
+    <value>Etiqueta para añadir</value>
+  </data>
+  <data name="Main.Selection.AddToAll" xml:space="preserve">
+    <value>Añadir a todas</value>
+  </data>
+  <data name="Main.Selection.TagPlaceholder" xml:space="preserve">
+    <value>Etiqueta</value>
+  </data>
+  <data name="Main.Selection.Restore" xml:space="preserve">
+    <value>Restaurar</value>
+  </data>
+  <data name="Main.Selection.MoveToTrash" xml:space="preserve">
+    <value>Mover a la papelera</value>
+  </data>
+  <data name="Main.Selection.DeleteForever" xml:space="preserve">
+    <value>Eliminar definitivamente…</value>
+  </data>
+  <data name="Main.Selection.DeleteKeyToolTip" xml:space="preserve">
+    <value>Tecla Supr</value>
+  </data>
+  <data name="Main.Selection.SelectionInfo" xml:space="preserve">
+    <value>Haz Ctrl+clic o Mayús+clic en una nota para cambiar la selección; pulsa Esc para dejar solo una seleccionada.</value>
+  </data>
+  <data name="Main.HistoryScroller.HistoryText" xml:space="preserve">
+    <value>Texto de la versión</value>
+  </data>
+  <data name="Main.TagBoxPlaceholder" xml:space="preserve">
+    <value>Añadir etiqueta…</value>
+  </data>
+  <data name="Main.NotesList.AutomationName" xml:space="preserve">
+    <value>Notas</value>
+  </data>
+  <data name="Main.Editor.AutomationName" xml:space="preserve">
+    <value>Texto de la nota</value>
+  </data>
+  <data name="Main.Preview.AutomationName" xml:space="preserve">
+    <value>Vista previa de Markdown</value>
+  </data>
+  <data name="Main.TagBox.AutomationName" xml:space="preserve">
+    <value>Etiquetas de esta nota</value>
+  </data>
+  <data name="Main.NotesPaneSizer.AutomationName" xml:space="preserve">
+    <value>Ancho de la lista de notas</value>
+  </data>
+  <data name="Main.ContextMenu.Unpin" xml:space="preserve">
+    <value>{count, plural, one {Dejar de fijar} other {Dejar de fijar # notas}}</value>
+    <comment>One resource for both forms: which categories a language needs, and where the number goes, is the translator's decision. # is the count.</comment>
+  </data>
+  <data name="Main.Editor.TitlePlaceholder" xml:space="preserve">
+    <value>Título</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Main.FindReplace.Replaced" xml:space="preserve">
+    <value>{count, plural, one {# sustitución} other {# sustituciones}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count. English needs no distinction here; other languages do.</comment>
+  </data>
+  <data name="Main.Dialog.Share.Title" xml:space="preserve">
+    <value>{count, plural, one {¿Compartir esta nota?} other {¿Compartir estas # notas?}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Main.Dialog.Share.Message" xml:space="preserve">
+    <value>{count, plural, one {Añadir {tag} como etiqueta comparte esta nota con esa cuenta de Simplenote.} other {Añadir {tag} como etiqueta comparte estas # notas con esa cuenta de Simplenote.}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count. {tag} is the email address being added.</comment>
+  </data>
+  <data name="Main.Dialog.Share.Confirm" xml:space="preserve">
+    <value>Compartir</value>
+    <comment>Button that confirms sharing</comment>
+  </data>
+  <data name="Main.Dialog.StopSharing.Title" xml:space="preserve">
+    <value>¿Dejar de compartir?</value>
+  </data>
+  <data name="Main.Dialog.StopSharing.Message" xml:space="preserve">
+    <value>Al quitar {tag}, dejarás de compartir esta nota con esa cuenta de Simplenote.</value>
+    <comment>{tag} is the email address being removed.</comment>
+  </data>
+  <data name="Main.Dialog.StopSharing.Confirm" xml:space="preserve">
+    <value>Dejar de compartir</value>
+    <comment>Button that confirms unsharing</comment>
+  </data>
+  <data name="Main.Dialog.DeleteForever.Title" xml:space="preserve">
+    <value>{count, plural, one {¿Eliminar definitivamente?} other {¿Eliminar definitivamente # notas?}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Main.Dialog.DeleteForever.Message" xml:space="preserve">
+    <value>{count, plural, one {“{title}” se eliminará de todos tus dispositivos. Esta acción no se puede deshacer.} other {Estas # notas se eliminarán de todos tus dispositivos. Esta acción no se puede deshacer.}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count. {title} is the note's title, only used in the single-note form.</comment>
+  </data>
+  <data name="Main.Dialog.DeleteForever.Confirm" xml:space="preserve">
+    <value>Eliminar definitivamente</value>
+    <comment>Button that confirms deletion</comment>
+  </data>
+  <data name="Main.Selection.Summary" xml:space="preserve">
+    <value>{count, plural, one {# nota seleccionada} other {# notas seleccionadas}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Main.Selection.TagAdded" xml:space="preserve">
+    <value>{count, plural, =0 {{total, plural, one {Ya tiene la etiqueta “{tag}”} other {Todas tienen ya la etiqueta “{tag}”}}} one {Se añadió “{tag}” a # nota} other {Se añadió “{tag}” a # notas}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count. {count} is how many notes the tag was added to and {total} is how many were asked: with none added, {total} decides whether one note or several already had it.</comment>
+  </data>
+  <data name="Main.PublicLink.Copy" xml:space="preserve">
+    <value>Copiar enlace público</value>
+  </data>
+  <data name="Main.PublicLink.Publishing" xml:space="preserve">
+    <value>Publicando…</value>
+    <comment>Shown while the public link is being created</comment>
+  </data>
+  <data name="Main.Note.New" xml:space="preserve">
+    <value>Nota nueva</value>
+    <comment>Title shown for a note with no text yet</comment>
+  </data>
+  <data name="Main.Note.Untitled" xml:space="preserve">
+    <value>Nota sin título</value>
+    <comment>Used where a note is listed by title and has none</comment>
+  </data>
+  <data name="Main.History.Now" xml:space="preserve">
+    <value>Ahora</value>
+    <comment>The current version of the note, as opposed to an older one</comment>
+  </data>
+  <data name="Main.Note.Yesterday" xml:space="preserve">
+    <value>Ayer</value>
+    <comment>In the note list, instead of a date</comment>
+  </data>
+  <data name="Main.History.JustNow" xml:space="preserve">
+    <value>Ahora mismo</value>
+  </data>
+  <data name="Main.History.MinutesAgo" xml:space="preserve">
+    <value>{count, plural, one {Hace 1 minuto} other {Hace # minutos}}</value>
+    <comment># is the count</comment>
+  </data>
+  <data name="Main.History.HoursAgo" xml:space="preserve">
+    <value>{count, plural, one {Hace 1 hora} other {Hace # horas}}</value>
+    <comment># is the count</comment>
+  </data>
+  <data name="Main.History.YesterdayAt" xml:space="preserve">
+    <value>Ayer, {time}</value>
+    <comment>{time} is a time such as 14:30</comment>
+  </data>
+  <data name="Main.History.UnknownDate" xml:space="preserve">
+    <value>Fecha desconocida</value>
+  </data>
+  <data name="Main.History.Words" xml:space="preserve">
+    <value>{count, plural, one {1 palabra} other {# palabras}}</value>
+    <comment># is the count</comment>
+  </data>
+  <data name="Main.History.VersionLabel" xml:space="preserve">
+    <value>Versión {version}</value>
+    <comment>{version} is the version number</comment>
+  </data>
+  <data name="Main.Metrics.Never" xml:space="preserve">
+    <value>Nunca</value>
+    <comment>Answer to “last synced” when it never has been</comment>
+  </data>
+  <data name="Shell.NewNote" xml:space="preserve">
+    <value>Nota nueva</value>
+    <comment>Navigation item, and its accessible name</comment>
+  </data>
+  <data name="Shell.AllNotes" xml:space="preserve">
+    <value>Todas las notas</value>
+  </data>
+  <data name="Shell.Trash" xml:space="preserve">
+    <value>Papelera</value>
+  </data>
+  <data name="Shell.EmptyTrash" xml:space="preserve">
+    <value>Vaciar papelera…</value>
+    <comment>Context menu command on the trash item</comment>
+  </data>
+  <data name="Shell.Tags" xml:space="preserve">
+    <value>Etiquetas</value>
+    <comment>Header above the tag list</comment>
+  </data>
+  <data name="Shell.Settings" xml:space="preserve">
+    <value>Configuración</value>
+    <comment>The navigation pane's own label for the settings page, which WinUI would otherwise supply.</comment>
+  </data>
+  <data name="Shell.Undo" xml:space="preserve">
+    <value>Deshacer</value>
+    <comment>Undoes the drag that just happened</comment>
+  </data>
+  <data name="Shell.Dialog.EmptyTrash.Title" xml:space="preserve">
+    <value>¿Vaciar la papelera?</value>
+  </data>
+  <data name="Shell.Dialog.EmptyTrash.Message" xml:space="preserve">
+    <value>{count, plural, one {La nota de la papelera se eliminará de todos tus dispositivos. Esta acción no se puede deshacer.} other {Las # notas de la papelera se eliminarán de todos tus dispositivos. Esta acción no se puede deshacer.}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Shell.Dialog.EmptyTrash.Confirm" xml:space="preserve">
+    <value>Vaciar papelera</value>
+  </data>
+  <data name="Shell.TagMenu.Rename" xml:space="preserve">
+    <value>Cambiar nombre…</value>
+  </data>
+  <data name="Shell.TagMenu.Delete" xml:space="preserve">
+    <value>Eliminar…</value>
+  </data>
+  <data name="Shell.TagMenu.MoveUp" xml:space="preserve">
+    <value>Subir</value>
+  </data>
+  <data name="Shell.TagMenu.MoveDown" xml:space="preserve">
+    <value>Bajar</value>
+  </data>
+  <data name="Shell.Dialog.RenameTag.Title" xml:space="preserve">
+    <value>Cambiar nombre de etiqueta</value>
+  </data>
+  <data name="Shell.Dialog.RenameTag.Placeholder" xml:space="preserve">
+    <value>Nombre de la etiqueta</value>
+  </data>
+  <data name="Shell.Dialog.RenameTag.Confirm" xml:space="preserve">
+    <value>Cambiar nombre</value>
+  </data>
+  <data name="Shell.Dialog.DeleteTag.Title" xml:space="preserve">
+    <value>¿Eliminar “{tag}”?</value>
+    <comment>{tag} is the tag's name</comment>
+  </data>
+  <data name="Shell.Dialog.DeleteTag.Message" xml:space="preserve">
+    <value>La etiqueta se quitará de todas tus notas en todos tus dispositivos. Las notas se conservarán.</value>
+  </data>
+  <data name="Shell.Dialog.DeleteTag.Confirm" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Shell.Drop.MoveAfter" xml:space="preserve">
+    <value>Mover después de “{tag}”</value>
+    <comment>Shown while dragging a tag over another</comment>
+  </data>
+  <data name="Shell.Drop.MoveBefore" xml:space="preserve">
+    <value>Mover antes de “{tag}”</value>
+    <comment>Shown while dragging a tag over another</comment>
+  </data>
+  <data name="Shell.Drop.AddTag" xml:space="preserve">
+    <value>Añadir etiqueta “{tag}”</value>
+    <comment>Shown while dragging notes onto a tag</comment>
+  </data>
+  <data name="Shell.Drop.Result" xml:space="preserve">
+    <value>{count, plural, =0 {{total, plural, one {Ya tiene la etiqueta “{tag}”} other {Todas tienen ya la etiqueta “{tag}”}}} one {Se añadió “{tag}”} other {Se añadió “{tag}” a # notas}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count. {count} is how many notes the tag was added to and {total} is how many were asked: with none added, {total} decides whether one note or several already had it.</comment>
+  </data>
+  <data name="Window.SearchPlaceholder" xml:space="preserve">
+    <value>Buscar notas…</value>
+  </data>
+  <data name="Window.Sync.StatusToolTip" xml:space="preserve">
+    <value>Estado de sincronización</value>
+  </data>
+  <data name="Window.WritingModel.Problem" xml:space="preserve">
+    <value>El modelo de escritura no se cargó</value>
+  </data>
+  <data name="Common.Dismiss" xml:space="preserve">
+    <value>Descartar</value>
+  </data>
+  <data name="Window.Sync.RetryNow" xml:space="preserve">
+    <value>Volver a intentarlo ahora</value>
+  </data>
+  <data name="Window.Sync.CopyDetails" xml:space="preserve">
+    <value>Copiar detalles</value>
+    <comment>Copies the sync error to the clipboard</comment>
+  </data>
+  <data name="Window.Sync.NotSynced" xml:space="preserve">
+    <value>Sin sincronizar</value>
+  </data>
+  <data name="Window.Verify.ChangeEmail" xml:space="preserve">
+    <value>Cambiar correo electrónico</value>
+  </data>
+  <data name="Window.Verify.Resend" xml:space="preserve">
+    <value>Reenviar correo</value>
+    <comment>Sends the verification email again</comment>
+  </data>
+  <data name="Window.Verify.Confirm" xml:space="preserve">
+    <value>Confirmar</value>
+    <comment>Starts email verification</comment>
+  </data>
+  <data name="Palette.NewNote" xml:space="preserve">
+    <value>Nota nueva</value>
+  </data>
+  <data name="Palette.FindInNote" xml:space="preserve">
+    <value>Buscar en la nota</value>
+  </data>
+  <data name="Palette.FindAndReplace" xml:space="preserve">
+    <value>Buscar y sustituir en la nota</value>
+  </data>
+  <data name="Palette.MarkdownPreview" xml:space="preserve">
+    <value>Vista previa de Markdown</value>
+  </data>
+  <data name="Palette.Checkboxes" xml:space="preserve">
+    <value>Añadir o quitar casillas de verificación</value>
+  </data>
+  <data name="Palette.NoteHistory" xml:space="preserve">
+    <value>Historial de la nota</value>
+  </data>
+  <data name="Palette.NoteDetails" xml:space="preserve">
+    <value>Detalles de la nota</value>
+  </data>
+  <data name="Palette.PrintNote" xml:space="preserve">
+    <value>Imprimir nota</value>
+  </data>
+  <data name="Palette.Unpin" xml:space="preserve">
+    <value>Dejar de fijar la nota</value>
+  </data>
+  <data name="Palette.Pin" xml:space="preserve">
+    <value>Fijar la nota arriba</value>
+  </data>
+  <data name="Palette.MarkdownOff" xml:space="preserve">
+    <value>Desactivar Markdown</value>
+  </data>
+  <data name="Palette.MarkdownOn" xml:space="preserve">
+    <value>Activar Markdown</value>
+  </data>
+  <data name="Palette.Unpublish" xml:space="preserve">
+    <value>Dejar de publicar la nota</value>
+  </data>
+  <data name="Palette.Publish" xml:space="preserve">
+    <value>Publicar la nota en la web</value>
+  </data>
+  <data name="Palette.CopyPublicLink" xml:space="preserve">
+    <value>Copiar el enlace público de la nota</value>
+  </data>
+  <data name="Palette.MoveToTrash" xml:space="preserve">
+    <value>Mover la nota a la papelera</value>
+  </data>
+  <data name="Palette.AllNotes" xml:space="preserve">
+    <value>Todas las notas</value>
+  </data>
+  <data name="Palette.Trash" xml:space="preserve">
+    <value>Papelera</value>
+  </data>
+  <data name="Palette.SearchNotes" xml:space="preserve">
+    <value>Buscar notas</value>
+  </data>
+  <data name="Palette.FocusMode" xml:space="preserve">
+    <value>Modo de concentración</value>
+  </data>
+  <data name="Palette.ToggleSidebar" xml:space="preserve">
+    <value>Mostrar u ocultar la barra lateral</value>
+  </data>
+  <data name="Palette.ToggleNoteList" xml:space="preserve">
+    <value>Mostrar u ocultar la lista de notas</value>
+  </data>
+  <data name="Palette.LargerText" xml:space="preserve">
+    <value>Aumentar el tamaño del texto</value>
+  </data>
+  <data name="Palette.SmallerText" xml:space="preserve">
+    <value>Reducir el tamaño del texto</value>
+  </data>
+  <data name="Palette.DefaultTextSize" xml:space="preserve">
+    <value>Tamaño de texto predeterminado</value>
+  </data>
+  <data name="Palette.Settings" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="Palette.KeyboardShortcuts" xml:space="preserve">
+    <value>Atajos de teclado</value>
+  </data>
+  <data name="Palette.Tag" xml:space="preserve">
+    <value>Etiqueta: {tag}</value>
+    <comment>{tag} is the tag's name; this entry filters the notes by it</comment>
+  </data>
+  <data name="Main.FindReplace.NoResults" xml:space="preserve">
+    <value>Sin resultados</value>
+  </data>
+  <data name="Main.FindReplace.ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# resultado} other {# resultados}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Main.FindReplace.CurrentOfTotal" xml:space="preserve">
+    <value>{current} de {total}</value>
+    <comment>Which match is selected, out of how many there are</comment>
+  </data>
+  <data name="Palette.SearchPlaceholder" xml:space="preserve">
+    <value>Buscar acciones y notas</value>
+  </data>
+  <data name="Palette.AutomationName" xml:space="preserve">
+    <value>Paleta de comandos</value>
+    <comment>Accessible name of the palette's search box</comment>
+  </data>
+  <data name="Crash.Title" xml:space="preserve">
+    <value>{app} se cerró inesperadamente</value>
+    <comment>{app} is the product name</comment>
+  </data>
+  <data name="Crash.Explanation" xml:space="preserve">
+    <value>Enviar estos detalles ayuda a solucionar el problema. Indican dónde ocurrió el fallo en la aplicación, no el contenido de tus notas: se omiten las citas, direcciones de correo y nombres de usuario.</value>
+  </data>
+  <data name="Crash.Details" xml:space="preserve">
+    <value>Detalles</value>
+    <comment>Header of the box holding the crash report</comment>
+  </data>
+  <data name="Crash.Report" xml:space="preserve">
+    <value>Notificar en GitHub</value>
+  </data>
+  <data name="Crash.CopyDetails" xml:space="preserve">
+    <value>Copiar detalles</value>
+  </data>
+  <data name="Crash.Copied" xml:space="preserve">
+    <value>Copiado</value>
+    <comment>Replaces the copy button's text once it has been pressed</comment>
+  </data>
+  <data name="Crash.Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Settings.Import.Problems" xml:space="preserve">
+    <value>No se pudieron leer algunos archivos:
+{problems}</value>
+    <comment>{problems} is one file and reason per line</comment>
+  </data>
+  <data name="Settings.Import.NothingTitle" xml:space="preserve">
+    <value>Nada que importar</value>
+  </data>
+  <data name="Settings.Import.NothingMessage" xml:space="preserve">
+    <value>Los archivos no contienen notas.</value>
+  </data>
+  <data name="Settings.Import.MarkdownForAll" xml:space="preserve">
+    <value>Activar Markdown para todas</value>
+  </data>
+  <data name="Settings.Import.Title" xml:space="preserve">
+    <value>{count, plural, one {¿Importar 1 nota?} other {¿Importar # notas?}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Settings.Import.Confirm" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="Settings.Import.Done" xml:space="preserve">
+    <value>{count, plural, one {Se importó 1 nota.} other {Se importaron # notas.}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Settings.Export.ZipChoice" xml:space="preserve">
+    <value>Archivo ZIP</value>
+    <comment>Name of the file type in the save dialog</comment>
+  </data>
+  <data name="Settings.Export.Done" xml:space="preserve">
+    <value>Exportado a {path}</value>
+  </data>
+  <data name="Settings.Export.FailedTitle" xml:space="preserve">
+    <value>No se pudo exportar</value>
+  </data>
+  <data name="Settings.LogOut.Title" xml:space="preserve">
+    <value>¿Cerrar sesión?</value>
+  </data>
+  <data name="Settings.LogOut.Message" xml:space="preserve">
+    <value>Tus notas se quitarán de este PC hasta que vuelvas a iniciar sesión. Se perderán los cambios que aún no se hayan sincronizado.</value>
+  </data>
+  <data name="Settings.LogOut.Confirm" xml:space="preserve">
+    <value>Cerrar sesión</value>
+  </data>
+  <data name="Settings.Licenses.Title" xml:space="preserve">
+    <value>Licencias de terceros</value>
+  </data>
+  <data name="Settings.DeleteAccount.Title" xml:space="preserve">
+    <value>Eliminar cuenta</value>
+  </data>
+  <data name="Settings.DeleteAccount.Message" xml:space="preserve">
+    <value>Al eliminar la cuenta de {email}, todas las notas creadas con esta cuenta se eliminarán definitivamente. Esta acción no se puede deshacer.</value>
+  </data>
+  <data name="Settings.DeleteAccount.Confirm" xml:space="preserve">
+    <value>Solicitar eliminación de la cuenta</value>
+  </data>
+  <data name="Settings.DeleteAccount.SentTitle" xml:space="preserve">
+    <value>Revisa tu correo electrónico</value>
+  </data>
+  <data name="Settings.DeleteAccount.SentMessage" xml:space="preserve">
+    <value>Hemos enviado un correo a {email}. Revisa tu bandeja de entrada y sigue las instrucciones para confirmar la eliminación de la cuenta.
+
+Tu cuenta no se eliminará hasta que recibamos tu confirmación.</value>
+  </data>
+  <data name="Settings.DeleteAccount.FailedTitle" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Settings.DeleteAccount.FailedMessage" xml:space="preserve">
+    <value>Se ha producido un error. Inténtalo de nuevo. Si persiste, escribe a support@simplenote.com.</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Common.Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Main.Preview.TaskLabel" xml:space="preserve">
+    <value>Tarea</value>
+    <comment>What a screen reader calls the box in front of a task in the preview; it reads whether the box is ticked itself.</comment>
+  </data>
+  <data name="Shortcuts.Section.View" xml:space="preserve">
+    <value>Vista</value>
+    <comment>Section heading in the keyboard shortcuts list</comment>
+  </data>
+  <data name="Shortcuts.Section.Navigation" xml:space="preserve">
+    <value>Navegación</value>
+    <comment>Section heading in the keyboard shortcuts list</comment>
+  </data>
+  <data name="Shortcuts.Section.Notes" xml:space="preserve">
+    <value>Notas</value>
+    <comment>Section heading in the keyboard shortcuts list</comment>
+  </data>
+  <data name="Shortcuts.ShowShortcuts" xml:space="preserve">
+    <value>Mostrar atajos de teclado</value>
+  </data>
+  <data name="Shortcuts.CommandPalette" xml:space="preserve">
+    <value>Paleta de comandos: busca una acción, etiqueta o nota</value>
+  </data>
+  <data name="Shortcuts.FocusMode" xml:space="preserve">
+    <value>Modo de concentración (ocultar la barra lateral y la lista de notas)</value>
+  </data>
+  <data name="Shortcuts.NextOrPreviousMatch" xml:space="preserve">
+    <value>Coincidencia siguiente o anterior de la búsqueda</value>
+  </data>
+  <data name="Shortcuts.NextMatch" xml:space="preserve">
+    <value>Siguiente coincidencia en la nota</value>
+  </data>
+  <data name="Shortcuts.PreviousMatch" xml:space="preserve">
+    <value>Coincidencia anterior en la nota</value>
+  </data>
+  <data name="Shortcuts.TextSize" xml:space="preserve">
+    <value>Aumentar o reducir el tamaño del texto</value>
+  </data>
+  <data name="Shortcuts.NoteAbove" xml:space="preserve">
+    <value>Abrir la nota de arriba</value>
+  </data>
+  <data name="Shortcuts.NoteBelow" xml:space="preserve">
+    <value>Abrir la nota de abajo</value>
+  </data>
+  <data name="Shortcuts.NoteOrTags" xml:space="preserve">
+    <value>Alternar entre la nota y sus etiquetas</value>
+  </data>
+  <data name="Shortcuts.SelectSeveral" xml:space="preserve">
+    <value>Seleccionar varias notas de la lista</value>
+  </data>
+  <data name="Shortcuts.TrashSelected" xml:space="preserve">
+    <value>Mover las notas seleccionadas a la papelera</value>
+  </data>
+  <data name="Shortcuts.NoteHistory" xml:space="preserve">
+    <value>Historial de la nota (Esc para cerrar)</value>
+  </data>
+  <data name="Shortcuts.ContinueList" xml:space="preserve">
+    <value>Continuar una lista (dos veces para terminarla)</value>
+  </data>
+  <data name="Shortcuts.IndentList" xml:space="preserve">
+    <value>Aumentar o reducir la sangría de un elemento de lista</value>
+  </data>
+  <data name="Sync.KeptLocally" xml:space="preserve">
+    <value>Tus cambios están guardados en este PC y se sincronizarán cuando vuelva la conexión.</value>
+    <comment>Ends the sync error messages, which are assembled from two resources so this sentence is translated once.</comment>
+  </data>
+  <data name="Sync.Label.Offline" xml:space="preserve">
+    <value>Sin conexión</value>
+  </data>
+  <data name="Sync.Label.Error" xml:space="preserve">
+    <value>Error de sincronización</value>
+  </data>
+  <data name="Sync.Label.Unsynced" xml:space="preserve">
+    <value>{count, plural, one {1 cambio sin sincronizar} other {# cambios sin sincronizar}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Sync.Title.Offline" xml:space="preserve">
+    <value>No se puede conectar a {server}</value>
+    <comment>{server} is the sync server's address</comment>
+  </data>
+  <data name="Sync.Title.Insecure" xml:space="preserve">
+    <value>No se pudo establecer una conexión segura</value>
+  </data>
+  <data name="Sync.Title.NotResponding" xml:space="preserve">
+    <value>{server} no responde</value>
+  </data>
+  <data name="Sync.Title.NotASyncServer" xml:space="preserve">
+    <value>No es un servidor de sincronización</value>
+  </data>
+  <data name="Sync.Title.Refused" xml:space="preserve">
+    <value>{server} rechazó la conexión</value>
+  </data>
+  <data name="Sync.Title.Unexpected" xml:space="preserve">
+    <value>La sincronización se detuvo por un error</value>
+  </data>
+  <data name="Sync.Message.Offline" xml:space="preserve">
+    <value>Comprueba tu conexión a Internet.</value>
+  </data>
+  <data name="Sync.Message.Insecure" xml:space="preserve">
+    <value>Algo entre este PC y {server} impide establecer una conexión segura: puede ser un proxy, un cortafuegos, un antivirus que inspecciona el tráfico web o una fecha y hora incorrectas en este PC.</value>
+  </data>
+  <data name="Sync.Message.ServerError" xml:space="preserve">
+    <value>{server} respondió con un error ({status}). Normalmente es temporal.</value>
+  </data>
+  <data name="Sync.Message.NotASyncServer" xml:space="preserve">
+    <value>El servidor respondió (HTTP {status}), pero no abrió una conexión de sincronización. Si utilizas tu propio servidor, comprueba la dirección.</value>
+  </data>
+  <data name="Sync.Message.Refused" xml:space="preserve">
+    <value>El servidor respondió con el error {status}. Si estás en una red de trabajo o de un centro educativo, es posible que esté bloqueando {server}.</value>
+  </data>
+  <data name="Sync.Message.Unexpected" xml:space="preserve">
+    <value>Ha ocurrido un error inesperado. La aplicación seguirá intentándolo; si persiste, copia los detalles e inclúyelos al notificarlo.</value>
+  </data>
+  <data name="Sync.Rejected.TooLarge" xml:space="preserve">
+    <value>Es demasiado grande para sincronizarla.</value>
+  </data>
+  <data name="Sync.Rejected.NoPermission" xml:space="preserve">
+    <value>No tienes permiso para modificarla.</value>
+  </data>
+  <data name="Sync.Rejected.Unreadable" xml:space="preserve">
+    <value>{server} no pudo leer el cambio.</value>
+  </data>
+  <data name="Sync.Rejected.Other" xml:space="preserve">
+    <value>{server} rechazó el cambio (error {code}).</value>
+  </data>
+  <data name="Sync.Verify.Title" xml:space="preserve">
+    <value>Verifica tu correo electrónico</value>
+  </data>
+  <data name="Sync.Verify.Review" xml:space="preserve">
+    <value>Revisa tu cuenta</value>
+  </data>
+  <data name="Sync.Verify.Sent" xml:space="preserve">
+    <value>Hemos enviado un enlace a {email}. Ábrelo para verificar tu cuenta.</value>
+  </data>
+  <data name="Sync.Verify.Confirm" xml:space="preserve">
+    <value>Confirma que {email} es tu dirección de correo para poder recuperar el acceso a tus notas.</value>
+  </data>
+  <data name="Sync.Downloading" xml:space="preserve">
+    <value>Descargando notas…</value>
+  </data>
+  <data name="Sync.SignedOut" xml:space="preserve">
+    <value>Simplenote cerró la sesión en este PC, normalmente porque cambió la contraseña de la cuenta. Vuelve a iniciar sesión para sincronizar tus notas.</value>
+  </data>
+  <data name="Sync.Syncing" xml:space="preserve">
+    <value>Sincronizando…</value>
+  </data>
+  <data name="Sync.Unsent" xml:space="preserve">
+    <value>{count, plural, one {1 nota o etiqueta tiene cambios pendientes de sincronización.} other {# notas y etiquetas tienen cambios pendientes de sincronización.}}</value>
+    <comment>One resource for every form: which plural categories a language needs, and where the number goes, are the translator's decisions. # is the count.</comment>
+  </data>
+  <data name="Sync.UnsyncedIntro" xml:space="preserve">
+    <value>{server} rechazó estos cambios. Se conservan en este PC y se volverán a enviar cuando los modifiques.</value>
+  </data>
+  <data name="Sync.TagTitle" xml:space="preserve">
+    <value>Etiqueta “{tag}”</value>
+    <comment>How a rejected tag is listed, as opposed to a note</comment>
+  </data>
+  <data name="Main.History.NeverSynced" xml:space="preserve">
+    <value>Esta nota aún no se ha sincronizado, así que no tiene versiones anteriores.</value>
+  </data>
+  <data name="Main.History.Incomplete" xml:space="preserve">
+    <value>No se puede conectar al servidor; solo se muestran las versiones consultadas anteriormente.</value>
+  </data>
+  <data name="Main.History.NoOlderVersions" xml:space="preserve">
+    <value>Esta nota no tiene versiones anteriores.</value>
+  </data>
+  <data name="Main.History.ServerKeepsFewer" xml:space="preserve">
+    <value>El servidor no conserva las versiones más antiguas.</value>
+  </data>
+  <data name="Keys.Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+    <comment>Key name as this language writes it in a shortcut</comment>
+  </data>
+  <data name="Keys.Shift" xml:space="preserve">
+    <value>Mayús</value>
+    <comment>Key name as this language writes it in a shortcut</comment>
+  </data>
+  <data name="Keys.Enter" xml:space="preserve">
+    <value>Intro</value>
+    <comment>Key name as this language writes it in a shortcut</comment>
+  </data>
+  <data name="Keys.Delete" xml:space="preserve">
+    <value>Supr</value>
+    <comment>Key name as this language writes it in a shortcut</comment>
+  </data>
+  <data name="Keys.Tab" xml:space="preserve">
+    <value>Tab</value>
+    <comment>Key name as this language writes it in a shortcut</comment>
+  </data>
+  <data name="Keys.Or" xml:space="preserve">
+    <value>o</value>
+    <comment>Joins two different shortcuts for the same action</comment>
+  </data>
+  <data name="Shortcuts.SelectSeveralKeys" xml:space="preserve">
+    <value>{ctrl} o {shift} + clic, {ctrl} + A</value>
+    <comment>The keys for selecting several notes; {ctrl} and {shift} are the key names</comment>
+  </data>
+  <data name="Palette.WritingTools" xml:space="preserve">
+    <value>Herramientas de escritura</value>
+  </data>
+  <data name="Palette.WritingToolAction" xml:space="preserve">
+    <value>Herramientas de escritura: {tool}</value>
+    <comment>One command palette entry per writing tool; {tool} is the tool's name</comment>
+  </data>
+  <data name="Shortcuts.WritingToolActions" xml:space="preserve">
+    <value>Escribir, reescribir y resumir (herramientas de escritura)</value>
+  </data>
+  <data name="WritingTools.Write" xml:space="preserve">
+    <value>Escribir</value>
+  </data>
+  <data name="WritingTools.Rewrite" xml:space="preserve">
+    <value>Reescribir</value>
+  </data>
+  <data name="WritingTools.Summarize" xml:space="preserve">
+    <value>Resumir</value>
+  </data>
+  <data name="WritingTools.MakeShorter" xml:space="preserve">
+    <value>Acortar</value>
+  </data>
+  <data name="WritingTools.MakeLonger" xml:space="preserve">
+    <value>Alargar</value>
+  </data>
+  <data name="WritingTools.ToneFormal" xml:space="preserve">
+    <value>Tono formal</value>
+  </data>
+  <data name="WritingTools.ToneCasual" xml:space="preserve">
+    <value>Tono informal</value>
+  </data>
+  <data name="WritingTools.ToneInspirational" xml:space="preserve">
+    <value>Tono inspirador</value>
+  </data>
+  <data name="WritingTools.ToneHumorous" xml:space="preserve">
+    <value>Tono humorístico</value>
+  </data>
+  <data name="WritingTools.FormatParagraph" xml:space="preserve">
+    <value>Párrafo</value>
+  </data>
+  <data name="WritingTools.FormatList" xml:space="preserve">
+    <value>Lista</value>
+  </data>
+  <data name="WritingTools.FormatBusiness" xml:space="preserve">
+    <value>Profesional</value>
+  </data>
+  <data name="WritingTools.FormatAcademic" xml:space="preserve">
+    <value>Académico</value>
+  </data>
+  <data name="WritingTools.FormatMarketing" xml:space="preserve">
+    <value>Marketing</value>
+  </data>
+  <data name="WritingTools.FormatPoetry" xml:space="preserve">
+    <value>Poesía</value>
+  </data>
+  <data name="Main.CommandBar.WritingTools" xml:space="preserve">
+    <value>Herramientas de escritura</value>
+  </data>
+  <data name="Main.CommandBar.WritingToolsToolTip" xml:space="preserve">
+    <value>Herramientas de escritura (Ctrl+Mayús+W)</value>
+    <comment>The shortcut is part of the text because Windows names the keys differently per language</comment>
+  </data>
+  <data name="Main.WritingTools.SetUp" xml:space="preserve">
+    <value>Configurar herramientas de escritura…</value>
+  </data>
+  <data name="Main.WritingTools.WhatToWrite" xml:space="preserve">
+    <value>¿Qué debería escribir?</value>
+  </data>
+  <data name="Main.WritingTools.ChangeTone" xml:space="preserve">
+    <value>Cambiar tono</value>
+  </data>
+  <data name="Main.WritingTools.ChangeFormat" xml:space="preserve">
+    <value>Cambiar formato</value>
+  </data>
+  <data name="Main.WritingTools.Tone.Formal" xml:space="preserve">
+    <value>Formal</value>
+  </data>
+  <data name="Main.WritingTools.Tone.Casual" xml:space="preserve">
+    <value>Informal</value>
+  </data>
+  <data name="Main.WritingTools.Tone.Inspirational" xml:space="preserve">
+    <value>Inspirador</value>
+  </data>
+  <data name="Main.WritingTools.Tone.Humorous" xml:space="preserve">
+    <value>Humorístico</value>
+  </data>
+  <data name="Main.WritingTools.Format.Paragraph" xml:space="preserve">
+    <value>Párrafo</value>
+  </data>
+  <data name="Main.WritingTools.Format.List" xml:space="preserve">
+    <value>Lista</value>
+  </data>
+  <data name="Main.WritingTools.Format.Business" xml:space="preserve">
+    <value>Profesional</value>
+  </data>
+  <data name="Main.WritingTools.Format.Academic" xml:space="preserve">
+    <value>Académico</value>
+  </data>
+  <data name="Main.WritingTools.Format.Marketing" xml:space="preserve">
+    <value>Marketing</value>
+  </data>
+  <data name="Main.WritingTools.Format.Poetry" xml:space="preserve">
+    <value>Poesía</value>
+  </data>
+  <data name="Settings.WritingTools.Header" xml:space="preserve">
+    <value>Herramientas de escritura</value>
+  </data>
+  <data name="Settings.WritingTools.Description" xml:space="preserve">
+    <value>Reescribe, resume y cambia el tono de las notas con un modelo de IA que se ejecuta en este PC</value>
+  </data>
+  <data name="Settings.WritingTools.Show.Header" xml:space="preserve">
+    <value>Mostrar herramientas de escritura</value>
+  </data>
+  <data name="Settings.WritingTools.Show.Description" xml:space="preserve">
+    <value>En la barra de herramientas de la nota y mediante sus atajos de teclado</value>
+  </data>
+  <data name="Settings.WritingTools.Models.Header" xml:space="preserve">
+    <value>Modelos</value>
+  </data>
+  <data name="Settings.WritingTools.Models.Description" xml:space="preserve">
+    <value>Aquí también aparecen los modelos instalados con Foundry Local</value>
+  </data>
+  <data name="Settings.WritingTools.Models.Manage" xml:space="preserve">
+    <value>Administrar modelos…</value>
+  </data>
+  <data name="Settings.WritingTools.LoadAtStart.Header" xml:space="preserve">
+    <value>Cargar el modelo al iniciar FluentNote</value>
+  </data>
+  <data name="Settings.WritingTools.LoadAtStart.Description" xml:space="preserve">
+    <value>Así la primera herramienta que uses no tendrá que esperar a que se cargue, aunque ocupará memoria mientras FluentNote esté abierto</value>
+  </data>
+  <data name="Models.Title" xml:space="preserve">
+    <value>Modelos de herramientas de escritura</value>
+  </data>
+  <data name="Models.Intro" xml:space="preserve">
+    <value>Las herramientas de escritura utilizan un modelo de IA que se ejecuta en este PC: tus notas nunca salen de él. Aquí también aparecen los modelos instalados con Foundry Local.</value>
+  </data>
+  <data name="Models.Search" xml:space="preserve">
+    <value>Buscar modelos</value>
+  </data>
+  <data name="Models.List.AutomationName" xml:space="preserve">
+    <value>Modelos</value>
+  </data>
+  <data name="Models.DownloadFor" xml:space="preserve">
+    <value>Descargar {model}</value>
+  </data>
+  <data name="Models.CancelFor" xml:space="preserve">
+    <value>Detener la descarga de {model}</value>
+  </data>
+  <data name="Models.UseFor" xml:space="preserve">
+    <value>Usar {model}</value>
+  </data>
+  <data name="Models.DeleteFor" xml:space="preserve">
+    <value>Eliminar {model}</value>
+  </data>
+  <data name="Models.Device" xml:space="preserve">
+    <value>Dispositivo</value>
+  </data>
+  <data name="Models.DeviceToolTip" xml:space="preserve">
+    <value>Tipo de procesador en el que se ejecuta el modelo</value>
+  </data>
+  <data name="Models.AnyDevice" xml:space="preserve">
+    <value>Cualquier dispositivo</value>
+  </data>
+  <data name="Models.Loading" xml:space="preserve">
+    <value>Obteniendo lista de modelos…</value>
+  </data>
+  <data name="Models.LoadFailed" xml:space="preserve">
+    <value>No se pudo obtener la lista de modelos</value>
+  </data>
+  <data name="Models.NoMatch" xml:space="preserve">
+    <value>Ningún modelo coincide.</value>
+  </data>
+  <data name="Models.Group.OnThisPc" xml:space="preserve">
+    <value>En este PC</value>
+  </data>
+  <data name="Models.Group.Available" xml:space="preserve">
+    <value>Disponibles para descargar</value>
+  </data>
+  <data name="Models.Download" xml:space="preserve">
+    <value>Descargar</value>
+  </data>
+  <data name="Models.Use" xml:space="preserve">
+    <value>Usar</value>
+  </data>
+  <data name="Models.InUse" xml:space="preserve">
+    <value>En uso</value>
+  </data>
+  <data name="Models.Delete" xml:space="preserve">
+    <value>Eliminar de este PC</value>
+  </data>
+  <data name="Models.State.Downloading" xml:space="preserve">
+    <value>Descargando…</value>
+  </data>
+  <data name="Models.State.Downloaded" xml:space="preserve">
+    <value>Descargado</value>
+  </data>
+  <data name="Models.State.Foundry" xml:space="preserve">
+    <value>Instalado con Foundry Local</value>
+  </data>
+  <data name="Models.Reasoning" xml:space="preserve">
+    <value>Razona antes de responder, por lo que es más lento</value>
+  </data>
+  <data name="Models.Context" xml:space="preserve">
+    <value>Lee hasta {tokens} tokens</value>
+    <comment>{tokens} is already abbreviated, as in 128K</comment>
+  </data>
+  <data name="Models.License" xml:space="preserve">
+    <value>Licencia: {license}</value>
+  </data>
+  <data name="Models.AlsoNeeds" xml:space="preserve">
+    <value>También necesita {provider}, que solo se descarga una vez</value>
+  </data>
+  <data name="Models.DownloadFailed" xml:space="preserve">
+    <value>No se pudo descargar: {error}</value>
+  </data>
+  <data name="Models.DeleteFailed" xml:space="preserve">
+    <value>No se pudo eliminar: {error}</value>
+  </data>
+  <data name="WritingTools.LoadingWritingModel" xml:space="preserve">
+    <value>Cargando el modelo de escritura…</value>
+  </data>
+  <data name="WritingTools.LoadingModel" xml:space="preserve">
+    <value>Cargando el modelo…</value>
+  </data>
+  <data name="WritingTools.Working" xml:space="preserve">
+    <value>Procesando…</value>
+  </data>
+  <data name="WritingTools.Failed" xml:space="preserve">
+    <value>Las herramientas de escritura no pudieron terminar</value>
+  </data>
+  <data name="WritingTools.ChooseModel" xml:space="preserve">
+    <value>Primero elige un modelo para las herramientas de escritura.</value>
+  </data>
+  <data name="WritingTools.NotInCatalog" xml:space="preserve">
+    <value>Ese modelo ya no está en el catálogo.</value>
+  </data>
+  <data name="WritingTools.NotOnThisPc" xml:space="preserve">
+    <value>Ese modelo ya no está en este PC.</value>
+  </data>
+  <data name="WritingTools.Downloading" xml:space="preserve">
+    <value>Descargando {what}…</value>
+  </data>
+  <data name="WritingTools.DownloadingPercent" xml:space="preserve">
+    <value>Descargando {what}… {percent}%</value>
+    <comment>{percent} is a whole number from 0 to 100; the sign is literal</comment>
+  </data>
+  <data name="WritingTools.Unfinished" xml:space="preserve">
+    <value>El modelo siguió generando texto sin terminar, como sucede a veces con los modelos pequeños. Inténtalo de nuevo o elige un modelo más grande en Configuración.</value>
+  </data>
+  <data name="WritingTools.Unchanged" xml:space="preserve">
+    <value>El modelo devolvió el texto sin cambios, como sucede a veces con los modelos pequeños. Inténtalo de nuevo o elige un modelo más grande en Configuración.</value>
+  </data>
+  <data name="Providers.Cuda" xml:space="preserve">
+    <value>Compatibilidad con GPU NVIDIA (CUDA)</value>
+  </data>
+  <data name="Providers.TensorRt" xml:space="preserve">
+    <value>Compatibilidad con GPU NVIDIA (TensorRT)</value>
+  </data>
+  <data name="Providers.OpenVino" xml:space="preserve">
+    <value>Compatibilidad con GPU y NPU Intel (OpenVINO)</value>
+  </data>
+  <data name="Providers.Qnn" xml:space="preserve">
+    <value>Compatibilidad con NPU Qualcomm</value>
+  </data>
+  <data name="Providers.VitisAi" xml:space="preserve">
+    <value>Compatibilidad con NPU AMD</value>
+  </data>
+  <data name="Providers.Gpu" xml:space="preserve">
+    <value>Compatibilidad con GPU</value>
+  </data>
+  <data name="Providers.Other" xml:space="preserve">
+    <value>Compatibilidad con {provider}</value>
+    <comment>{provider} is a name the catalog gave, not a translated one</comment>
+  </data>
+  <data name="Providers.CantRun" xml:space="preserve">
+    <value>No puede ejecutarse en este PC: necesita {provider}</value>
+  </data>
+  <data name="Providers.CantSetUp" xml:space="preserve">
+    <value>No puede ejecutarse en este PC: no se pudo configurar {provider}. Elige otro modelo.</value>
+  </data>
+  <data name="Providers.CudaMissing" xml:space="preserve">
+    <value>No puede ejecutarse en este PC: necesita el entorno de ejecución CUDA 12 de NVIDIA (parte del CUDA Toolkit), que no está instalado. Elige otro modelo.</value>
+  </data>
+  <data name="Main.WritingTools.RequestPlaceholder" xml:space="preserve">
+    <value>Por ejemplo: una lista de cosas para llevar a un fin de semana en la montaña</value>
+  </data>
+  <data name="Main.WritingTools.WriteToolTip" xml:space="preserve">
+    <value>Escribir (Ctrl+Intro)</value>
+    <comment>The shortcut is part of the text because Windows names the keys differently per language</comment>
+  </data>
+  <data name="Main.WritingTools.SourceChanged" xml:space="preserve">
+    <value>El texto original ha cambiado desde entonces, por lo que no se puede sustituir. Aun así, puedes seleccionar y copiar el resultado.</value>
+  </data>
+  <data name="Main.WritingTools.Insert" xml:space="preserve">
+    <value>Insertar</value>
+  </data>
+  <data name="Main.WritingTools.Replace" xml:space="preserve">
+    <value>Sustituir</value>
+  </data>
+  <data name="Main.WritingTools.InsertBelow" xml:space="preserve">
+    <value>Insertar debajo</value>
+  </data>
+  <data name="Main.WritingTools.Discard" xml:space="preserve">
+    <value>Descartar</value>
+  </data>
+  <data name="Models.SmallWarning" xml:space="preserve">
+    <value>Los modelos pequeños se descargan rápido y necesitan poca memoria, pero sus resultados suelen ser deficientes: pueden ignorar las instrucciones, detenerse antes de tiempo o devolver el texto sin cambios. Si una herramienta no da buenos resultados, prueba un modelo más grande.</value>
+  </data>
+  <data name="Main.Editor.LinkSuggestions" xml:space="preserve">
+    <value>Notas que enlazar</value>
+  </data>
+  <data name="Shortcuts.PastePlainText" xml:space="preserve">
+    <value>Pegar sin formato</value>
+  </data>
+  <data name="Widgets.Notes.Name" xml:space="preserve">
+    <value>Notas</value>
+  </data>
+  <data name="Widgets.Notes.Description" xml:space="preserve">
+    <value>Tus notas fijadas y las más recientes</value>
+  </data>
+  <data name="Widgets.Note.Name" xml:space="preserve">
+    <value>Una nota</value>
+  </data>
+  <data name="Widgets.Note.Description" xml:space="preserve">
+    <value>Una nota que elijas</value>
+  </data>
+  <data name="Widgets.Choose" xml:space="preserve">
+    <value>Elegir una nota</value>
+  </data>
+  <data name="Widgets.Done" xml:space="preserve">
+    <value>Listo</value>
+  </data>
+  <data name="Widgets.Open" xml:space="preserve">
+    <value>Abrir FluentNote</value>
+  </data>
+  <data name="Widgets.SignIn" xml:space="preserve">
+    <value>Inicia sesión en FluentNote para ver aquí tus notas.</value>
+  </data>
+  <data name="Widgets.NoNotes" xml:space="preserve">
+    <value>Aún no hay notas</value>
+  </data>
+  <data name="Widgets.NoNoteChosen" xml:space="preserve">
+    <value>Este widget muestra la nota que elijas.</value>
+  </data>
+  <data name="Widgets.NoteGone" xml:space="preserve">
+    <value>Esta nota se ha eliminado.</value>
+  </data>
+  <data name="Share.Description" xml:space="preserve">
+    <value>Guardar como nota</value>
+  </data>
+</root>

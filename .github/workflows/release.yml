@@ -1,0 +1,43 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Release
+    # The private repository has this file too, but only the public one releases
+    if: github.repository == 'francescomazzella/fluentnote'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Build
+        shell: pwsh
+        run: |
+          foreach ($platform in 'x64', 'ARM64') {
+              tools/build-release.ps1 -Version $env:GITHUB_REF_NAME.TrimStart('v') -Platform $platform -Output release
+          }
+
+      # Kept with the run rather than attached to the release: unsigned, they're only good for uploading to the Store
+      - uses: actions/upload-artifact@v5
+        with:
+          name: store-packages
+          path: release/*.msix
+          if-no-files-found: error
+
+      - name: Publish the release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create $env:GITHUB_REF_NAME --verify-tag --generate-notes --title "FluentNote $($env:GITHUB_REF_NAME.TrimStart('v'))"
